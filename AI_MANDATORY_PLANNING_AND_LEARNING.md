@@ -3,7 +3,7 @@
 ## VERSION 1.0 — MANDATORY PLANNING, VERIFICATION & CONTINUOUS LEARNING POLICY
 
 **Purpose:** Enforce structured Markdown planning before code modifications, baseline/post verification, error root-cause capture, and cross-session project learning on every task.  
-**Priority:** Mandatory project-level instruction paired with [`AI_PREFLIGHT_MASTER_PLAN.md`](AI_PREFLIGHT_MASTER_PLAN.md), [`AI_MANDATORY_RESEARCH_POLICY.md`](AI_MANDATORY_RESEARCH_POLICY.md), and [`AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md`](AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md).
+**Priority:** Mandatory project-level instruction paired with [`AI_PREFLIGHT_MASTER_PLAN.md`](AI_PREFLIGHT_MASTER_PLAN.md), [`AI_MANDATORY_RESEARCH_POLICY.md`](AI_MANDATORY_RESEARCH_POLICY.md), [`AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md`](AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md), and [`AI_MANDATORY_ADMIN_PANEL_POLICY.md`](AI_MANDATORY_ADMIN_PANEL_POLICY.md) (creating `plans/ADMIN_PANEL_IMPLEMENTATION_PLAN.md` when approved).
 
 ---
 

@@ -38,6 +38,25 @@ class TestPlanningAndLearning(unittest.TestCase):
             self.assertTrue(any("invalid status" in e for e in errors))
             self.assertTrue(any("Potential secret pattern" in e for e in errors))
 
+    def test_accepts_valid_admin_panel_plan_and_checks_headings(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "learning").mkdir()
+            (root / "plans").mkdir()
+            for doc in validate_planning_and_learning.REQUIRED_DOCS:
+                target_doc = root / doc
+                target_doc.parent.mkdir(parents=True, exist_ok=True)
+                target_doc.write_text("# Doc\nVerified content.\n", encoding="utf-8")
+            admin_plan = root / "plans" / "ADMIN_PANEL_IMPLEMENTATION_PLAN.md"
+            admin_plan.write_text(
+                "## 1. User Requirements\n## 7. Security Architecture\n## 10. Testing Plan\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_planning_and_learning.validate_repo(root), [])
+            admin_plan.write_text("## 1. User Requirements\n", encoding="utf-8")
+            errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Security Architecture" in e for e in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -15,6 +15,8 @@ REQUIRED_DOCS = (
     "AI_MANDATORY_PLANNING_AND_LEARNING.md",
     "AI_MANDATORY_RESEARCH_POLICY.md",
     "AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md",
+    "AI_MANDATORY_ADMIN_PANEL_POLICY.md",
+    "templates/admin-panel-implementation-plan.md",
     "references/development-workflow/cli-terminal-browser-access-policy.md",
     "references/ui-quality/browser-and-device-testing-policy.md",
     "learning/ERROR_HISTORY.md",
@@ -79,6 +81,15 @@ def validate_repo(repo_root: Path) -> list[str]:
     for plan in plan_files:
         if plan.is_symlink():
             errors.append(f"Plan file cannot be a symlink: plans/{plan.name}")
+            continue
+        if plan.name == "ADMIN_PANEL_IMPLEMENTATION_PLAN.md":
+            content = plan.read_text(encoding="utf-8", errors="replace")
+            for required_heading in ("## 1. User Requirements", "## 7. Security Architecture", "## 10. Testing Plan"):
+                if required_heading not in content:
+                    errors.append(f"plans/{plan.name} missing required section '{required_heading}'")
+            for pat in SECRET_PATTERNS:
+                if pat.search(content):
+                    errors.append(f"Potential secret pattern found inside plans/{plan.name}")
             continue
         if not TASK_NAME_RE.match(plan.name):
             errors.append(f"Invalid plan filename format (expected TASK-YYYYMMDD-NNN.md): plans/{plan.name}")
