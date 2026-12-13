@@ -13,11 +13,15 @@ DEFAULT_ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_DOCS = (
     "AI_PREFLIGHT_MASTER_PLAN.md",
     "AI_MANDATORY_PLANNING_AND_LEARNING.md",
+    "AI_MANDATORY_RESEARCH_POLICY.md",
     "references/development-workflow/cli-terminal-browser-access-policy.md",
     "references/ui-quality/browser-and-device-testing-policy.md",
     "learning/ERROR_HISTORY.md",
     "learning/LESSONS_LEARNED.md",
     "learning/PROJECT_KNOWLEDGE.md",
+    "research/RESEARCH_INDEX.md",
+    "research/TECHNICAL_DECISIONS.md",
+    "research/VERIFIED_SOURCES.md",
 )
 
 ALLOWED_STATUSES = {
@@ -101,7 +105,7 @@ def main() -> int:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
     plan_count = len([p for p in (repo_root / "plans").glob("TASK-*.md") if p.is_file()])
-    print(f"Valid planning & learning system ({plan_count} task plan(s), 3 learning records).")
+    print(f"Valid pre-flight, research, planning & learning system ({plan_count} task plan(s), 3 learning + 3 research records).")
     return 0
 
 

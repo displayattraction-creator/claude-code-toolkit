@@ -14,6 +14,9 @@ Maintain selective, low-overhead Markdown memory files in long-running software 
 | `learning/ERROR_HISTORY.md` | Root-cause error log (`ERR-NNN`: cause, detection, fix, prevention rule). | Whenever a failure, regression, or wrong assumption occurs. |
 | `learning/LESSONS_LEARNED.md` | Deduplicated actionable prevention lessons from corrections and audits. | Whenever user feedback or verification reveals a repeatable lesson. |
 | `learning/PROJECT_KNOWLEDGE.md` | Verified architecture facts, build/test commands, and scope limits. | Whenever confirmed repo knowledge changes. |
+| `research/RESEARCH_INDEX.md` | Topic index of completed technical investigations and conclusions. | When a non-trivial technical lookup finishes. |
+| `research/TECHNICAL_DECISIONS.md` | Multi-option engineering comparisons with verified tradeoffs. | When choosing libraries, protocols, or architecture. |
+| `research/VERIFIED_SOURCES.md` | Official docs/repos actually consulted, scope dates, and `NOT TESTED` limits. | Whenever external documentation informs a design. |
 | `TASKS.md` | Active task, done/pending checkpoints, and next target file/test for resume. | At each phase boundary and task handoff. |
 | `CHANGELOG.md` | Concise chronological summary of changes, modified files, reused code, and tests run. | Upon completing verified tasks. |
 
