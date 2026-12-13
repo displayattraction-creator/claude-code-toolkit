@@ -1,0 +1,41 @@
+from __future__ import annotations
+
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+import validate_planning_and_learning  # noqa: E402
+
+
+class TestPlanningAndLearning(unittest.TestCase):
+    def test_bundled_planning_and_learning_valid(self) -> None:
+        errors = validate_planning_and_learning.validate_repo(REPO_ROOT)
+        self.assertEqual(errors, [])
+
+    def test_rejects_bad_plan_name_invalid_status_or_secret(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "learning").mkdir()
+            (root / "plans").mkdir()
+            for doc in validate_planning_and_learning.REQUIRED_DOCS:
+                (root / doc).write_text("# Doc\nVerified content.\n", encoding="utf-8")
+            bad_plan = root / "plans" / "bad_plan.md"
+            bad_plan.write_text(
+                "## A. Task Information\n- **Status:** UNKNOWN\n"
+                "## F. Implementation Plan\n## G. Testing Plan\n"
+                + ("ghp_" + "A" * 20),
+                encoding="utf-8",
+            )
+            errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Invalid plan filename format" in e for e in errors))
+            self.assertTrue(any("invalid status" in e for e in errors))
+            self.assertTrue(any("Potential secret pattern" in e for e in errors))
+
+
+if __name__ == "__main__":
+    unittest.main()

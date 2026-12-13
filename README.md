@@ -8,7 +8,7 @@
 Generic AI coding prompts either flood context windows with irrelevant checklists, miss authorization/business-logic flaws, or perform unsafe commands without approval. **AI Security Engineer** solves this with progressive-disclosure reference modules, stdlib-only offline inspection/validation scripts, strict approval gates, and a universal `"Setup this repository."` workflow.
 
 ## Main Features
-- **Mandatory Pre-Flight Control Gate ([`AI_PREFLIGHT_MASTER_PLAN.md`](AI_PREFLIGHT_MASTER_PLAN.md)):** Prevents blind coding on arrival of any new prompt by enforcing `Understand -> Inspect Existing Code & Memory -> Reuse-First Check -> Targeted Domain Audits (UI/API/Auth/Token/Upload/DB/Performance/Security) -> Baseline Tests -> Minimal Plan -> Verification -> 13-Point Report`.
+- **Mandatory Pre-Flight & Continuous Learning Gates ([`AI_PREFLIGHT_MASTER_PLAN.md`](AI_PREFLIGHT_MASTER_PLAN.md), [`AI_MANDATORY_PLANNING_AND_LEARNING.md`](AI_MANDATORY_PLANNING_AND_LEARNING.md)):** Prevents blind coding on any task by enforcing `Understand -> Task Plan (plans/TASK-YYYYMMDD-NNN.md) -> Inspect Existing Code & Learning Memory (learning/) -> Reuse-First Check -> Targeted Domain Audits -> Baseline/Post Verification -> Error & Lesson Capture -> 13-Point Report`, validated via `scripts/validate_planning_and_learning.py`.
 - **18 Modular Security Domains (46 Categories):** Progressive-disclosure references covering backend, database, Firebase, API (BOLA/IDOR, BFLA), auth, RBAC/ABAC, payment/wallet, frontend, Android, iOS, file upload, server/cloud, supply chain, privacy, AI security, sessions/tokens, business logic, and infrastructure ([references/README.md](references/README.md)).
 - **Cross-Cutting Engineering Capabilities:**
   - **Universal Future Project Setup (`"Setup this repository."`):** Read-only discovery and non-destructive setup via [scripts/setup_repository.py](scripts/setup_repository.py) and [docs/future-project-setup.md](docs/future-project-setup.md).
@@ -77,6 +77,7 @@ python scripts/public_apis_catalog.py --validate
 python scripts/ui_ecosystem_catalog.py --validate
 python scripts/engineering_tooling_catalog.py --validate
 python scripts/ai_platforms_catalog.py --validate
+python scripts/validate_planning_and_learning.py
 python scripts/mcp_and_skill_audit.py . --fail-on-unicode
 ```
 

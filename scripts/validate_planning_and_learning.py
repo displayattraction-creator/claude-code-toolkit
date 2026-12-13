@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Validate mandatory pre-flight, task plan, and continuous learning files (stdlib only)."""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from pathlib import Path
+
+DEFAULT_ROOT = Path(__file__).resolve().parents[1]
+
+REQUIRED_DOCS = (
+    "AI_PREFLIGHT_MASTER_PLAN.md",
+    "AI_MANDATORY_PLANNING_AND_LEARNING.md",
+    "learning/ERROR_HISTORY.md",
+    "learning/LESSONS_LEARNED.md",
+    "learning/PROJECT_KNOWLEDGE.md",
+)
+
+ALLOWED_STATUSES = {
+    "DRAFT",
+    "AUDITING",
+    "READY",
+    "IN_PROGRESS",
+    "TESTING",
+    "BLOCKED",
+    "COMPLETED",
+    "CANCELLED",
+}
+
+TASK_NAME_RE = re.compile(r"^TASK-\d{8}-\d{3}\.md$")
+STATUS_RE = re.compile(r"(?im)^\s*-\s*\*\*Status:\*\*\s*`?([A-Z_]+)`?")
+SECRET_PATTERNS = (
+    re.compile(r"\bnvapi-[A-Za-z0-9_-]{12,}\b"),
+    re.compile(r"\bsk-(?:or|ant|proj)?-[A-Za-z0-9_-]{12,}\b"),
+    re.compile(r"\bgh[pousr]_[A-Za-z0-9]{16,}\b"),
+    re.compile(r"\bAIza[0-9A-Za-z\-_]{20,}\b"),
+)
+
+
+def validate_repo(repo_root: Path) -> list[str]:
+    errors: list[str] = []
+    if not repo_root.is_dir():
+        return [f"Repository root does not exist: {repo_root}"]
+
+    for rel in REQUIRED_DOCS:
+        fp = repo_root / rel
+        if not fp.is_file() or fp.is_symlink():
+            errors.append(f"Missing required planning/learning file: {rel}")
+            continue
+        text = fp.read_text(encoding="utf-8", errors="replace")
+        if not text.strip():
+            errors.append(f"Empty planning/learning file: {rel}")
+        for pat in SECRET_PATTERNS:
+            if pat.search(text):
+                errors.append(f"Potential secret pattern found inside {rel}")
+
+    plans_dir = repo_root / "plans"
+    if not plans_dir.is_dir() or plans_dir.is_symlink():
+        errors.append("Missing required directory: plans/")
+        return errors
+
+    plan_files = sorted(p for p in plans_dir.iterdir() if p.is_file() and p.suffix.lower() == ".md")
+    if not plan_files:
+        errors.append("plans/ directory must contain at least one TASK-YYYYMMDD-NNN.md plan file")
+        return errors
+
+    for plan in plan_files:
+        if plan.is_symlink():
+            errors.append(f"Plan file cannot be a symlink: plans/{plan.name}")
+            continue
+        if not TASK_NAME_RE.match(plan.name):
+            errors.append(f"Invalid plan filename format (expected TASK-YYYYMMDD-NNN.md): plans/{plan.name}")
+        content = plan.read_text(encoding="utf-8", errors="replace")
+        for required_heading in ("## A. Task Information", "## F. Implementation Plan", "## G. Testing Plan"):
+            if required_heading not in content:
+                errors.append(f"plans/{plan.name} missing required section '{required_heading}'")
+        m = STATUS_RE.search(content)
+        if not m:
+            errors.append(f"plans/{plan.name} missing '- **Status:** <STATUS>' metadata")
+        elif m.group(1).upper() not in ALLOWED_STATUSES:
+            errors.append(f"plans/{plan.name} has invalid status '{m.group(1)}'")
+        for pat in SECRET_PATTERNS:
+            if pat.search(content):
+                errors.append(f"Potential secret pattern found inside plans/{plan.name}")
+
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate mandatory planning & continuous learning artifacts.")
+    parser.add_argument("--root", default=str(DEFAULT_ROOT), help="Path to repository root (default: toolkit root)")
+    args = parser.parse_args()
+    repo_root = Path(args.root).resolve()
+    errors = validate_repo(repo_root)
+    if errors:
+        for err in errors:
+            print(f"ERROR: {err}", file=sys.stderr)
+        return 1
+    plan_count = len([p for p in (repo_root / "plans").glob("TASK-*.md") if p.is_file()])
+    print(f"Valid planning & learning system ({plan_count} task plan(s), 3 learning records).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

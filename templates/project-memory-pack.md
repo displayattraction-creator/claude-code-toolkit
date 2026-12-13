@@ -10,6 +10,10 @@ Maintain selective, low-overhead Markdown memory files in long-running software 
 | `COMPONENT_REGISTRY.md` | Canonical reusable pages, screens, UI primitives, providers, controllers, and API clients. | When adding or extending a shared component/service. |
 | `DECISIONS.md` | Settled technical tradeoffs, chosen patterns, and why rejected alternatives failed. | When making non-trivial architectural or license decisions. |
 | `KNOWN_ISSUES.md` | Confirmed bugs, root cause file/method, reproduction conditions, and workaround/fix status. | When triaging crashes, ANRs, test flakiness, or blockers. |
+| `plans/TASK-YYYYMMDD-NNN.md` | Task objective, reuse table, risk/testing/rollback plan, and verified closeout status. | Created before code changes and finalized after tests pass. |
+| `learning/ERROR_HISTORY.md` | Root-cause error log (`ERR-NNN`: cause, detection, fix, prevention rule). | Whenever a failure, regression, or wrong assumption occurs. |
+| `learning/LESSONS_LEARNED.md` | Deduplicated actionable prevention lessons from corrections and audits. | Whenever user feedback or verification reveals a repeatable lesson. |
+| `learning/PROJECT_KNOWLEDGE.md` | Verified architecture facts, build/test commands, and scope limits. | Whenever confirmed repo knowledge changes. |
 | `TASKS.md` | Active task, done/pending checkpoints, and next target file/test for resume. | At each phase boundary and task handoff. |
 | `CHANGELOG.md` | Concise chronological summary of changes, modified files, reused code, and tests run. | Upon completing verified tasks. |
 

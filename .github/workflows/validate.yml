@@ -64,4 +64,5 @@ jobs:
           python scripts/ui_ecosystem_catalog.py --validate
           python scripts/engineering_tooling_catalog.py --validate
           python scripts/ai_platforms_catalog.py --validate
+          python scripts/validate_planning_and_learning.py
           python scripts/mcp_and_skill_audit.py . --fail-on-unicode
