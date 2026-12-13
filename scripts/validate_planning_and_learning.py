@@ -18,6 +18,8 @@ REQUIRED_DOCS = (
     "AI_MANDATORY_ADMIN_PANEL_POLICY.md",
     "AI_PROJECT_GROWTH_AGENT_POLICY.md",
     "AI_PINTEREST_UI_UX_RESEARCH_POLICY.md",
+    "AI_AUTONOMOUS_PC_HANG_RECOVERY_POLICY.md",
+    "Documentation/PC_PERFORMANCE_RECOVERY_LOG.md",
     "templates/admin-panel-implementation-plan.md",
     "templates/project-growth-agent-pack.md",
     "templates/ui-ux-research-plan.md",
