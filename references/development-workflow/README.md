@@ -1,6 +1,6 @@
 # Autonomous Development Workflow
 
-A **cross-cutting capability** guiding AI coding agents to understand context, discover actual tool capabilities, research responsibly, plan efficiently, and respect approval boundaries—kept separate from the 18 numbered security domains.
+A **cross-cutting capability** guiding AI coding agents to understand context, discover actual tool capabilities, research responsibly, plan efficiently, and respect approval boundaries—kept separate from the 18 numbered security domains. Pair with root control gate [AI_PREFLIGHT_MASTER_PLAN.md](../../AI_PREFLIGHT_MASTER_PLAN.md).
 
 ## On-Demand Loading
 Load only the files relevant to the current task:

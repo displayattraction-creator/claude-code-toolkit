@@ -8,6 +8,7 @@
 Generic AI coding prompts either flood context windows with irrelevant checklists, miss authorization/business-logic flaws, or perform unsafe commands without approval. **AI Security Engineer** solves this with progressive-disclosure reference modules, stdlib-only offline inspection/validation scripts, strict approval gates, and a universal `"Setup this repository."` workflow.
 
 ## Main Features
+- **Mandatory Pre-Flight Control Gate ([`AI_PREFLIGHT_MASTER_PLAN.md`](AI_PREFLIGHT_MASTER_PLAN.md)):** Prevents blind coding on arrival of any new prompt by enforcing `Understand -> Inspect Existing Code & Memory -> Reuse-First Check -> Targeted Domain Audits (UI/API/Auth/Token/Upload/DB/Performance/Security) -> Baseline Tests -> Minimal Plan -> Verification -> 13-Point Report`.
 - **18 Modular Security Domains (46 Categories):** Progressive-disclosure references covering backend, database, Firebase, API (BOLA/IDOR, BFLA), auth, RBAC/ABAC, payment/wallet, frontend, Android, iOS, file upload, server/cloud, supply chain, privacy, AI security, sessions/tokens, business logic, and infrastructure ([references/README.md](references/README.md)).
 - **Cross-Cutting Engineering Capabilities:**
   - **Universal Future Project Setup (`"Setup this repository."`):** Read-only discovery and non-destructive setup via [scripts/setup_repository.py](scripts/setup_repository.py) and [docs/future-project-setup.md](docs/future-project-setup.md).
