@@ -65,6 +65,7 @@ After completing implementation, compare live outcomes against expectations and 
 - [`research/RESEARCH_INDEX.md`](research/RESEARCH_INDEX.md) — Topics & verified conclusions index
 - [`research/TECHNICAL_DECISIONS.md`](research/TECHNICAL_DECISIONS.md) — Cross-task architecture & tooling evaluations
 - [`research/VERIFIED_SOURCES.md`](research/VERIFIED_SOURCES.md) — Actually consulted documentation, dates, versions, and scope notes
+- [`AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md`](AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md) + `research/MULTI_AI_RESEARCH_LOG.md`, `REAL_WORLD_SOLUTIONS.md`, and `VERIFIED_IMPLEMENTATIONS.md` — Selective multi-AI collaboration, anti-hallucination verification, and community comparison records
 
 ---
 

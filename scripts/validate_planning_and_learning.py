@@ -14,6 +14,7 @@ REQUIRED_DOCS = (
     "AI_PREFLIGHT_MASTER_PLAN.md",
     "AI_MANDATORY_PLANNING_AND_LEARNING.md",
     "AI_MANDATORY_RESEARCH_POLICY.md",
+    "AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md",
     "references/development-workflow/cli-terminal-browser-access-policy.md",
     "references/ui-quality/browser-and-device-testing-policy.md",
     "learning/ERROR_HISTORY.md",
@@ -22,6 +23,9 @@ REQUIRED_DOCS = (
     "research/RESEARCH_INDEX.md",
     "research/TECHNICAL_DECISIONS.md",
     "research/VERIFIED_SOURCES.md",
+    "research/MULTI_AI_RESEARCH_LOG.md",
+    "research/REAL_WORLD_SOLUTIONS.md",
+    "research/VERIFIED_IMPLEMENTATIONS.md",
 )
 
 ALLOWED_STATUSES = {
@@ -105,7 +109,7 @@ def main() -> int:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
     plan_count = len([p for p in (repo_root / "plans").glob("TASK-*.md") if p.is_file()])
-    print(f"Valid pre-flight, research, planning & learning system ({plan_count} task plan(s), 3 learning + 3 research records).")
+    print(f"Valid pre-flight, research, planning & learning system ({plan_count} task plan(s), 3 learning + 6 research records).")
     return 0
 
 

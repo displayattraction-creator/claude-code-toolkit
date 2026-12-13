@@ -1,5 +1,7 @@
 # External AI Consultation & Token Optimization
 
+> **Governing Policy:** Governed by [`AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md`](../../AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md) — treat external AIs as collaborators rather than unverified authorities, keep secrets/private repos confidential, never bypass login/CAPTCHA gates, verify package/API claims against official docs/code, and log actual consultations in [`research/MULTI_AI_RESEARCH_LOG.md`](../../research/MULTI_AI_RESEARCH_LOG.md).
+
 ## Automatic ChatGPT Planning Workflow
 
 For **substantial new software projects**:

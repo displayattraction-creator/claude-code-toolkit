@@ -17,6 +17,9 @@ Maintain selective, low-overhead Markdown memory files in long-running software 
 | `research/RESEARCH_INDEX.md` | Topic index of completed technical investigations and conclusions. | When a non-trivial technical lookup finishes. |
 | `research/TECHNICAL_DECISIONS.md` | Multi-option engineering comparisons with verified tradeoffs. | When choosing libraries, protocols, or architecture. |
 | `research/VERIFIED_SOURCES.md` | Official docs/repos actually consulted, scope dates, and `NOT TESTED` limits. | Whenever external documentation informs a design. |
+| `research/MULTI_AI_RESEARCH_LOG.md` | Authorized external AI consultations, questions, and unverified boundaries. | Only when an external AI consultation actually occurs. |
+| `research/REAL_WORLD_SOLUTIONS.md` | Proven production patterns verified against docs/tests. | When adopting real-world engineering solutions. |
+| `research/VERIFIED_IMPLEMENTATIONS.md` | Locally validated implementations, compatibility notes, and check commands. | Whenever implementations pass verification. |
 | `TASKS.md` | Active task, done/pending checkpoints, and next target file/test for resume. | At each phase boundary and task handoff. |
 | `CHANGELOG.md` | Concise chronological summary of changes, modified files, reused code, and tests run. | Upon completing verified tasks. |
 
