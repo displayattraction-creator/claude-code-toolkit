@@ -11,6 +11,7 @@ Load only the files relevant to the current task:
 - [Assets & External Tools](assets-and-external-tools.md) — Safe browser/design/media workflows, consent gates, and asset verification.
 - [Efficient Workflows & Learning](efficient-workflows-and-learning.md) — Token-efficient repo-map/symbol indexing, terminal output filtering (without hiding errors), failure-loop guards, minimal-diff editing, and 7-file cross-session project memory checkpoints (`templates/project-memory-pack.md`).
 - [Reuse-First Architecture & Central Navigation / Browser Policy](reuse-first-and-navigation-architecture.md) — Pre-creation codebase/route/service inspection (`go_router`, `React Router`, `React Navigation`, `Riverpod`), centralized single-controller `webview_flutter` Browser Page rules, duplicate prevention, minimal-change planning, and mandatory Reuse Audit reporting.
+- [Mandatory CLI, Terminal & Browser Access Policy](cli-terminal-browser-access-policy.md) — Upfront project-level Terminal/CLI, Chrome, DevTools, and Android ADB/Emulator permission prompt, Windows tooling reuse, CLI self-diagnostics, single dev-server live reproduce-fix-retest loop, and safe terminal approval boundaries.
 
 ## Templates
 - [Development Plan Template](../../templates/development-plan.md)

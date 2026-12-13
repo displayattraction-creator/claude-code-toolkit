@@ -49,6 +49,7 @@ Search existing project indexes and symbols before proposing changes:
 - Shared UI components, state management, API clients, backend endpoints, database models
 - Authentication, token storage/refresh logic, upload/download services, security middleware
 - Existing tests and `.env.example` configuration (never read or print secret values)
+- Runtime environment access via [`references/development-workflow/cli-terminal-browser-access-policy.md`](references/development-workflow/cli-terminal-browser-access-policy.md) (request Terminal/CLI, Chrome/DevTools, and Android ADB permission before debugging live apps)
 
 Do not re-read the entire repository when targeted symbol searches or directory indexes suffice.
 

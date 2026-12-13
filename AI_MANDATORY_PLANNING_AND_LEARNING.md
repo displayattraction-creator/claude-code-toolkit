@@ -56,6 +56,12 @@ Whenever a task modifies UI, UX, CSS, responsive layouts, forms, dashboards, or 
 2. Inspect baseline UI -> implement one meaningful section at a time -> hot-reload/re-check Mobile (`320x568`..`430x932`), Tablet (`768x1024`..`1024x768`), Desktop (`1280x720`..`1920x1080`), console errors, network status, and accessibility continuously instead of waiting until completion.
 3. Separate real physical device checks from Chrome DevTools emulation honestly in the Final Responsive Test Report.
 
+### Mandatory CLI, Terminal & Browser Access Gate (Runtime Debugging & Verification)
+Before running UI/UX, responsive, debugging, performance, or application troubleshooting tasks, apply [`references/development-workflow/cli-terminal-browser-access-policy.md`](references/development-workflow/cli-terminal-browser-access-policy.md):
+1. Request bounded project-level access upfront (Terminal/CLI, Dev Server, Google Chrome, DevTools, and Android ADB/Emulator where applicable) without assuming ungranted permissions or touching global/private user settings.
+2. Perform CLI self-diagnostics (actual cwd, scripts, runtimes, `git status`, `.env` var names only), launch/reuse a single local dev server, reproduce live console/network/layout errors, fix minimally, reload, and verify regression tests cleanly.
+3. On Android ADB tasks, obtain consent first, keep `adb logcat -d -t 500` bounded, and never clear app data (`pm clear`), uninstall user apps, or read personal files without explicit approval.
+
 ---
 
 ## 5. Mandatory Error Learning System (`learning/ERROR_HISTORY.md`)

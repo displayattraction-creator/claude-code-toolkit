@@ -13,6 +13,7 @@ DEFAULT_ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_DOCS = (
     "AI_PREFLIGHT_MASTER_PLAN.md",
     "AI_MANDATORY_PLANNING_AND_LEARNING.md",
+    "references/development-workflow/cli-terminal-browser-access-policy.md",
     "references/ui-quality/browser-and-device-testing-policy.md",
     "learning/ERROR_HISTORY.md",
     "learning/LESSONS_LEARNED.md",
