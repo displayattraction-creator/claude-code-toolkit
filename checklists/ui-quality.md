@@ -1,5 +1,6 @@
 # UI Quality & Consistency Checklist
 
+- [ ] **Pinterest & Real-World Design Research:** Relevant UI references studied on Pinterest / Mobbin / Material 3 / Apple HIG (`plans/UI_UX_RESEARCH_<TASK_ID>.md`), inspecting existing components first without copying proprietary branding/logos ([Pinterest UI/UX Research Policy](../AI_PINTEREST_UI_UX_RESEARCH_POLICY.md)).
 - [ ] **Browser & Device Permission + Continuous QA:** Explicit Chrome/browser & real-device/ADB permission requested before UI coding; sections tested continuously via live DevTools across Mobile (`320x568`..`430x932`), Tablet (`768x1024`..`1024x768`), Desktop (`1280x720`..`1920x1080`), and console/network with real-device vs emulation reported honestly ([Mandatory Browser & Device Testing Policy](../references/ui-quality/browser-and-device-testing-policy.md)).
 - [ ] **Responsive-First:** Mobile, tablet, desktop, and large-screen layouts planned (consulting ChatGPT first per [Mandatory UI/UX Planning Rule](../references/ui-quality/ui-chatgpt-plan.md)); no horizontal overflow or clipping ([Responsive-First Planning](../references/ui-quality/responsive-first-planning.md)).
 - [ ] **Design System & Copy:** Shared tokens/components reused; concise copy; no Lorem Ipsum; consistent language/localization ([Design System & Content](../references/ui-quality/design-system-and-content.md)).

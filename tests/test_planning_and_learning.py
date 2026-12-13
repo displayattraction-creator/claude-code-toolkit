@@ -57,6 +57,19 @@ class TestPlanningAndLearning(unittest.TestCase):
             errors = validate_planning_and_learning.validate_repo(root)
             self.assertTrue(any("Security Architecture" in e for e in errors))
 
+            admin_plan.unlink()
+            ui_plan = root / "plans" / "UI_UX_RESEARCH_TASK-20261214-001.md"
+            ui_plan.write_text(
+                "## 1. User Requirement & Existing Screen Audit\n"
+                "## 2. Pinterest & Design Platform Research\n"
+                "## 4. Implementation & Browser Verification Plan\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_planning_and_learning.validate_repo(root), [])
+            ui_plan.write_text("## 1. User Requirement & Existing Screen Audit\n", encoding="utf-8")
+            ui_errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Pinterest & Design Platform Research" in e for e in ui_errors))
+
 
 if __name__ == "__main__":
     unittest.main()

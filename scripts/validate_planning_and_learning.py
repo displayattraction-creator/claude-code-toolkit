@@ -17,8 +17,10 @@ REQUIRED_DOCS = (
     "AI_REAL_WORLD_RESEARCH_AND_COLLABORATION.md",
     "AI_MANDATORY_ADMIN_PANEL_POLICY.md",
     "AI_PROJECT_GROWTH_AGENT_POLICY.md",
+    "AI_PINTEREST_UI_UX_RESEARCH_POLICY.md",
     "templates/admin-panel-implementation-plan.md",
     "templates/project-growth-agent-pack.md",
+    "templates/ui-ux-research-plan.md",
     "references/development-workflow/cli-terminal-browser-access-policy.md",
     "references/ui-quality/browser-and-device-testing-policy.md",
     "learning/ERROR_HISTORY.md",
@@ -84,9 +86,18 @@ def validate_repo(repo_root: Path) -> list[str]:
         if plan.is_symlink():
             errors.append(f"Plan file cannot be a symlink: plans/{plan.name}")
             continue
+        special_headings = None
         if plan.name == "ADMIN_PANEL_IMPLEMENTATION_PLAN.md":
+            special_headings = ("## 1. User Requirements", "## 7. Security Architecture", "## 10. Testing Plan")
+        elif plan.name.startswith("UI_UX_RESEARCH_") and TASK_NAME_RE.match(plan.name.removeprefix("UI_UX_RESEARCH_")):
+            special_headings = (
+                "## 1. User Requirement",
+                "## 2. Pinterest & Design Platform Research",
+                "## 4. Implementation & Browser Verification Plan",
+            )
+        if special_headings is not None:
             content = plan.read_text(encoding="utf-8", errors="replace")
-            for required_heading in ("## 1. User Requirements", "## 7. Security Architecture", "## 10. Testing Plan"):
+            for required_heading in special_headings:
                 if required_heading not in content:
                     errors.append(f"plans/{plan.name} missing required section '{required_heading}'")
             for pat in SECRET_PATTERNS:
