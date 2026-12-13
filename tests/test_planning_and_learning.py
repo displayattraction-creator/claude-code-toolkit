@@ -23,7 +23,9 @@ class TestPlanningAndLearning(unittest.TestCase):
             (root / "learning").mkdir()
             (root / "plans").mkdir()
             for doc in validate_planning_and_learning.REQUIRED_DOCS:
-                (root / doc).write_text("# Doc\nVerified content.\n", encoding="utf-8")
+                target_doc = root / doc
+                target_doc.parent.mkdir(parents=True, exist_ok=True)
+                target_doc.write_text("# Doc\nVerified content.\n", encoding="utf-8")
             bad_plan = root / "plans" / "bad_plan.md"
             bad_plan.write_text(
                 "## A. Task Information\n- **Status:** UNKNOWN\n"

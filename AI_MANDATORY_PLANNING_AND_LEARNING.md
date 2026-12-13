@@ -50,6 +50,12 @@ Straightforward low-risk fixes may proceed immediately after logging a concise p
 - Run baseline checks before modifying code and targeted + regression checks after modifying code; **never claim unexecuted tests passed**.
 - Mark a task `COMPLETED` **only** after all required verification passes or unrun limitations are explicitly documented as `NOT TESTED` / `BLOCKED`.
 
+### Mandatory Browser & Real Device Testing Gate (UI / UX / Responsive Tasks)
+Whenever a task modifies UI, UX, CSS, responsive layouts, forms, dashboards, or visual screens, you **MUST** apply [`references/ui-quality/browser-and-device-testing-policy.md`](references/ui-quality/browser-and-device-testing-policy.md) before coding UI changes:
+1. Request explicit user permission first (recommending Google Chrome on Windows and explaining visual/console/responsive verification benefits; never access private files/accounts or test physical devices/ADB without consent).
+2. Inspect baseline UI -> implement one meaningful section at a time -> hot-reload/re-check Mobile (`320x568`..`430x932`), Tablet (`768x1024`..`1024x768`), Desktop (`1280x720`..`1920x1080`), console errors, network status, and accessibility continuously instead of waiting until completion.
+3. Separate real physical device checks from Chrome DevTools emulation honestly in the Final Responsive Test Report.
+
 ---
 
 ## 5. Mandatory Error Learning System (`learning/ERROR_HISTORY.md`)

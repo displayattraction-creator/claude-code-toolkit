@@ -77,7 +77,7 @@ Follow strict reuse priority:
 ## 4. Complete Application Audit Checklist (Load Matching Areas Only)
 
 - **A. UI / UX Audit:** Visual consistency, navigation usability, touch targets, forms/validation, loading/empty/error states, accessibility, themes/readability, broken links, and duplicate screens (avoid altering unrelated working screens).
-- **B. Responsive Design Audit:** Small/standard/large mobile (`390x844`), tablet (`768x1024`), desktop (`1280x800`), portrait/landscape, keyboard/safe areas, long text, large images, scroll overflow, and clipping.
+- **B. Responsive Design Audit:** Small/standard/large mobile (`320x568`..`430x932`), tablet (`768x1024`, `820x1180`, `1024x768`), desktop (`1280x720`..`1920x1080`), portrait/landscape, zoom, keyboard/safe areas, long text, large images, scroll overflow, and clipping — strictly enforcing [`references/ui-quality/browser-and-device-testing-policy.md`](references/ui-quality/browser-and-device-testing-policy.md) (request Chrome/browser & device permission first; test incrementally in live browser rather than after all UI is written; never claim real-device results from emulation alone).
 - **C. Frontend Functionality Audit:** Buttons, links, forms, search/filters/pagination/sorting, state updates, duplicate API calls, unnecessary rerenders, memory/listener/timer leaks, lifecycle cleanup, and browser history.
 - **D. API Security & Functionality Audit:** AuthN, AuthZ (BOLA/IDOR, BFLA verified server-side), input/output validation, rate limits, timeouts, CORS/CSRF, injection/XSS/SSRF, sensitive response stripping, pagination caps, duplicate calls, version compatibility.
 - **E. Server & Backend Security Audit:** Server/firewall/ports/SSH, HTTPS/TLS, security headers, env vars/secret hygiene, DB/admin permissions, session security, background jobs, logs/resource usage, vulnerable dependencies, off-webroot backups & recovery.
@@ -110,7 +110,7 @@ Testing is mandatory across three gates — **never fabricate unrun results**; s
 
 | Area | Required Verification Scope |
 | :--- | :--- |
-| UI & Responsive | Layout, navigation, mobile (`390x844`), tablet (`768x1024`), desktop (`1280x800`) |
+| UI & Responsive | Ask Chrome/device permission first ([`browser-and-device-testing-policy.md`](references/ui-quality/browser-and-device-testing-policy.md)); incremental live DevTools console/network/a11y + mobile/tablet/desktop viewports |
 | API, Login & Tokens | AuthZ/BOLA, status codes, validation, expiration, refresh, revocation |
 | Upload & Download | File signature/size validation, path safety, access control |
 | Database & Scoring | Indexed queries, transactions, server-side reward/balance integrity |

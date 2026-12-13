@@ -4,6 +4,7 @@ A **cross-cutting capability** guiding AI coding agents whenever they create or 
 
 ## On-Demand Loading
 Load only the files relevant to the detected UI stack and task:
+- [Mandatory Browser & Responsive Device Testing Policy](browser-and-device-testing-policy.md) — Request Chrome/browser & ADB device permission before UI coding, test continuously across Mobile/Tablet/Desktop viewports & DevTools console/network/a11y while building, and report emulation vs. real device results honestly.
 - [Responsive-First Planning](responsive-first-planning.md) — Viewports, breakpoints, grids, navigation, forms, dialogs, tables, and preserving existing layouts.
 - [Mandatory UI/UX Planning Rule (ChatGPT)](ui-chatgpt-plan.md) — Pre-implementation ChatGPT multi-device UI/UX blueprint (Mobile, Tablet, Desktop) for apps, websites, and web apps.
 - [Design System & Content](design-system-and-content.md) — Central tokens, typography, concise copy, localization/language consistency, and reusable components.
