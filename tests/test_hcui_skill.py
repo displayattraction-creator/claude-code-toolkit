@@ -50,6 +50,20 @@ class TestHcuiSkill(unittest.TestCase):
                 },
             )
 
+    def test_scan_no_emoji_ui_flags_emojis_and_preserves_multilingual_text(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "bad.tsx").write_text(
+                "<button>" + "\U0001f680" + " Launch " + "\u26a0\ufe0f" + "</button>",
+                encoding="utf-8",
+            )
+            (root / "clean.dart").write_text(
+                "Text('\u0932\u0949\u0917\u093f\u0928 \u0915\u0930\u0947\u0902'); // Icons.login",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_hcui.scan_no_emoji_ui(root), [("bad.tsx", 3)])
+            self.assertEqual(validate_hcui.main(["--scan-no-emoji", str(root)]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -28,8 +28,24 @@ RAW_COLOR_CLASS_RE = re.compile(
 )
 SPACE_UTILITY_RE = re.compile(r"\bspace-[xy]-\d+\b")
 POSITIVE_TABINDEX_RE = re.compile(r"\btabIndex\s*=\s*\{?\s*[1-9]\d*\s*\}?")
+EMOJI_UI_RE = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F]")
 UI_EXTENSIONS = {".css", ".scss", ".html", ".htm", ".jsx", ".tsx", ".vue", ".svelte"}
+NO_EMOJI_EXTENSIONS = UI_EXTENSIONS | {".dart", ".kt", ".swift"}
 IGNORED_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__", "dist", "build"}
+
+
+def _iter_ui_files(target_root: Path, extensions: set[str]):
+    resolved = target_root.resolve()
+    for dirpath, dirnames, filenames in os.walk(resolved, followlinks=False):
+        dirnames[:] = [
+            d for d in sorted(dirnames)
+            if d not in IGNORED_DIRS and not (Path(dirpath) / d).is_symlink()
+        ]
+        for fname in sorted(filenames):
+            fpath = Path(dirpath) / fname
+            if fpath.is_symlink() or fpath.suffix.lower() not in extensions:
+                continue
+            yield resolved, fpath
 
 
 def validate_hcui(repo_root: Path = REPO_ROOT) -> List[str]:
@@ -42,48 +58,41 @@ def validate_hcui(repo_root: Path = REPO_ROOT) -> List[str]:
 
 def scan_gradients(target_root: Path) -> List[Tuple[str, int]]:
     """Flag CSS/UI gradient occurrences for design-system review (read-only, symlink-safe)."""
-    resolved = target_root.resolve()
     findings: List[Tuple[str, int]] = []
-    for dirpath, dirnames, filenames in os.walk(resolved, followlinks=False):
-        dirnames[:] = [
-            d for d in sorted(dirnames)
-            if d not in IGNORED_DIRS and not (Path(dirpath) / d).is_symlink()
-        ]
-        for fname in sorted(filenames):
-            fpath = Path(dirpath) / fname
-            if fpath.is_symlink() or fpath.suffix.lower() not in UI_EXTENSIONS:
-                continue
-            text = fpath.read_text(encoding="utf-8", errors="ignore")
-            matches = len(GRADIENT_RE.findall(text))
-            if matches:
-                findings.append((fpath.relative_to(resolved).as_posix(), matches))
+    for resolved, fpath in _iter_ui_files(target_root, UI_EXTENSIONS):
+        text = fpath.read_text(encoding="utf-8", errors="ignore")
+        matches = len(GRADIENT_RE.findall(text))
+        if matches:
+            findings.append((fpath.relative_to(resolved).as_posix(), matches))
     return findings
 
 
 def scan_token_and_a11y_antipatterns(target_root: Path) -> List[Tuple[str, str, int]]:
     """Flag raw Tailwind palette colors, space-x/y utilities, and positive tabIndex in UI code."""
-    resolved = target_root.resolve()
     findings: List[Tuple[str, str, int]] = []
     checks = (
         ("raw_palette_color", RAW_COLOR_CLASS_RE),
         ("space_utility", SPACE_UTILITY_RE),
         ("positive_tabindex", POSITIVE_TABINDEX_RE),
     )
-    for dirpath, dirnames, filenames in os.walk(resolved, followlinks=False):
-        dirnames[:] = [
-            d for d in sorted(dirnames)
-            if d not in IGNORED_DIRS and not (Path(dirpath) / d).is_symlink()
-        ]
-        for fname in sorted(filenames):
-            fpath = Path(dirpath) / fname
-            if fpath.is_symlink() or fpath.suffix.lower() not in UI_EXTENSIONS:
-                continue
-            text = fpath.read_text(encoding="utf-8", errors="ignore")
-            rel = fpath.relative_to(resolved).as_posix()
-            for check_name, pattern in checks:
-                count = len(pattern.findall(text))
-                if count:
-                    findings.append((rel, check_name, count))
+    for resolved, fpath in _iter_ui_files(target_root, UI_EXTENSIONS):
+        text = fpath.read_text(encoding="utf-8", errors="ignore")
+        rel = fpath.relative_to(resolved).as_posix()
+        for check_name, pattern in checks:
+            count = len(pattern.findall(text))
+            if count:
+                findings.append((rel, check_name, count))
+    return findings
+
+
+def scan_no_emoji_ui(target_root: Path) -> List[Tuple[str, int]]:
+    """Flag emoji pictographs inside UI code while preserving multilingual text."""
+    findings: List[Tuple[str, int]] = []
+    for resolved, fpath in _iter_ui_files(target_root, NO_EMOJI_EXTENSIONS):
+        text = fpath.read_text(encoding="utf-8", errors="ignore")
+        matches = len(EMOJI_UI_RE.findall(text))
+        if matches:
+            findings.append((fpath.relative_to(resolved).as_posix(), matches))
     return findings
 
 
@@ -92,6 +101,7 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, default=REPO_ROOT, help="Repository root directory.")
     parser.add_argument("--scan-gradients", type=Path, default=None, help="Optional UI directory to flag gradients.")
     parser.add_argument("--scan-tokens", type=Path, default=None, help="Optional UI directory to flag raw palette colors, space-x/y, and positive tabIndex.")
+    parser.add_argument("--scan-no-emoji", type=Path, default=None, help="Optional UI directory to flag prohibited emoji pictographs in UI code.")
     args = parser.parse_args(argv)
 
     if args.scan_gradients is not None:
@@ -107,6 +117,13 @@ def main(argv: List[str] | None = None) -> int:
         for rel, kind, count in token_findings:
             print(f"- [REVIEW] {rel}: {kind} ({count})")
         return 0
+
+    if args.scan_no_emoji is not None:
+        emoji_findings = scan_no_emoji_ui(args.scan_no_emoji)
+        print(f"No-Emoji UI scan: {len(emoji_findings)} file(s) with emoji pictographs.")
+        for rel, count in emoji_findings:
+            print(f"- [FAIL] {rel}: {count} emoji pictograph(s)")
+        return 1 if emoji_findings else 0
 
     errors = validate_hcui(args.root)
     if errors:

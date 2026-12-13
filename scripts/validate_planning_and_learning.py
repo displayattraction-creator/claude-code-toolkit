@@ -19,7 +19,12 @@ REQUIRED_DOCS = (
     "AI_PROJECT_GROWTH_AGENT_POLICY.md",
     "AI_PINTEREST_UI_UX_RESEARCH_POLICY.md",
     "AI_AUTONOMOUS_PC_HANG_RECOVERY_POLICY.md",
+    "AI_FULL_PROJECT_DEPENDENCY_AND_IMPACT_ANALYSIS_POLICY.md",
+    "AI_NO_EMOJI_IN_UI_POLICY.md",
     "Documentation/PC_PERFORMANCE_RECOVERY_LOG.md",
+    "Documentation/PROJECT_DATA_FLOW_AND_DEPENDENCIES.md",
+    "PROJECT_DEPENDENCY_GRAPH.md",
+    "templates/dependency-impact-plan.md",
     "templates/admin-panel-implementation-plan.md",
     "templates/project-growth-agent-pack.md",
     "templates/ui-ux-research-plan.md",
@@ -96,6 +101,12 @@ def validate_repo(repo_root: Path) -> list[str]:
                 "## 1. User Requirement",
                 "## 2. Pinterest & Design Platform Research",
                 "## 4. Implementation & Browser Verification Plan",
+            )
+        elif plan.name.startswith("DEPENDENCY_IMPACT_") and TASK_NAME_RE.match(plan.name.removeprefix("DEPENDENCY_IMPACT_")):
+            special_headings = (
+                "## 1. Original Problem",
+                "## 3. Forward & Reverse Data Flow Diagram",
+                "## 6. End-to-End Connected Test Matrix",
             )
         if special_headings is not None:
             content = plan.read_text(encoding="utf-8", errors="replace")

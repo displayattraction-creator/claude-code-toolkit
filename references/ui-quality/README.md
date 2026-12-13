@@ -4,6 +4,7 @@ A **cross-cutting capability** guiding AI coding agents whenever they create or 
 
 ## On-Demand Loading
 Load only the files relevant to the detected UI stack and task:
+- [AI Strict No-Emoji UI/UX Policy](../../AI_NO_EMOJI_IN_UI_POLICY.md) — Ban emojis across new & legacy UIs (buttons, navs, cards, alerts, Admin/User panels); enforce consistent SVG/icon libraries checked by `python scripts/validate_hcui.py --scan-no-emoji <ui_dir>`.
 - [AI Pinterest UI/UX Research Policy](../../AI_PINTEREST_UI_UX_RESEARCH_POLICY.md) — Study ~5–10 Pinterest / Mobbin / Material 3 / Apple HIG design patterns (`plans/UI_UX_RESEARCH_<TASK_ID>.md`) before designing substantial UI screens, reusing existing styles without copying proprietary assets.
 - [Mandatory Browser & Responsive Device Testing Policy](browser-and-device-testing-policy.md) — Request Chrome/browser & ADB device permission before UI coding, test continuously across Mobile/Tablet/Desktop viewports & DevTools console/network/a11y while building, and report emulation vs. real device results honestly.
 - [Responsive-First Planning](responsive-first-planning.md) — Viewports, breakpoints, grids, navigation, forms, dialogs, tables, and preserving existing layouts.

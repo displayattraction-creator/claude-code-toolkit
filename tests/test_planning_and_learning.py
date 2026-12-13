@@ -70,6 +70,19 @@ class TestPlanningAndLearning(unittest.TestCase):
             ui_errors = validate_planning_and_learning.validate_repo(root)
             self.assertTrue(any("Pinterest & Design Platform Research" in e for e in ui_errors))
 
+            ui_plan.unlink()
+            dep_plan = root / "plans" / "DEPENDENCY_IMPACT_TASK-20261214-001.md"
+            dep_plan.write_text(
+                "## 1. Original Problem & Scope\n"
+                "## 3. Forward & Reverse Data Flow Diagram\n"
+                "## 6. End-to-End Connected Test Matrix & Results\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_planning_and_learning.validate_repo(root), [])
+            dep_plan.write_text("## 1. Original Problem & Scope\n", encoding="utf-8")
+            dep_errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Forward & Reverse Data Flow" in e for e in dep_errors))
+
 
 if __name__ == "__main__":
     unittest.main()
