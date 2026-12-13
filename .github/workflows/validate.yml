@@ -59,11 +59,9 @@ jobs:
           python scripts/validate_uire.py
           python scripts/validate_hcui.py
           python scripts/validate_arbie.py
-
-      - name: Validate Universal Product Architect (UPA)
-        run: |
-          python scripts/validate_upa.py
-          python scripts/validate_mermaid.py --root references/universal-product-architect
-          python scripts/validate_uire.py
-          python scripts/validate_hcui.py
-          python scripts/validate_arbie.py
+          python scripts/validate_llm_proxy.py
+          python scripts/public_apis_catalog.py --validate
+          python scripts/ui_ecosystem_catalog.py --validate
+          python scripts/engineering_tooling_catalog.py --validate
+          python scripts/ai_platforms_catalog.py --validate
+          python scripts/mcp_and_skill_audit.py . --fail-on-unicode

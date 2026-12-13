@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "source_reference": "https://github.com/codeaashu/free-claude-code",
+  "license": "MIT",
+  "providers": [
+    {
+      "provider_id": "nvidia_nim",
+      "display_name": "NVIDIA NIM",
+      "transport_type": "openai_chat",
+      "auth_mode": "api_key_env",
+      "credential_env": "NVIDIA_NIM_API_KEY",
+      "default_base_url": "https://integrate.api.nvidia.com/v1",
+      "capabilities": ["chat", "streaming", "tools", "thinking", "rate_limit"],
+      "security_notes": [
+        "Store NVIDIA_NIM_API_KEY in a secret manager or gitignored .env; never commit keys.",
+        "Configure proactive rolling-window throttle and max concurrency to respect upstream RPM limits."
+      ]
+    },
+    {
+      "provider_id": "open_router",
+      "display_name": "OpenRouter",
+      "transport_type": "anthropic_messages",
+      "auth_mode": "api_key_env",
+      "credential_env": "OPENROUTER_API_KEY",
+      "default_base_url": "https://openrouter.ai/api/v1",
+      "capabilities": ["chat", "streaming", "tools", "thinking", "native_anthropic"],
+      "security_notes": [
+        "Verify provider data-retention and logging policies before sending sensitive source code to free-tier models.",
+        "Store OPENROUTER_API_KEY outside version control."
+      ]
+    },
+    {
+      "provider_id": "deepseek",
+      "display_name": "DeepSeek",
+      "transport_type": "openai_chat",
+      "auth_mode": "api_key_env",
+      "credential_env": "DEEPSEEK_API_KEY",
+      "default_base_url": "https://api.deepseek.com",
+      "capabilities": ["chat", "streaming", "thinking"],
+      "security_notes": [
+        "Treat reasoning/thinking traces as untrusted model output before passing to tool parsers.",
+        "Store DEEPSEEK_API_KEY outside version control."
+      ]
+    },
+    {
+      "provider_id": "lmstudio",
+      "display_name": "LM Studio (Local)",
+      "transport_type": "anthropic_messages",
+      "auth_mode": "local_no_key",
+      "credential_env": null,
+      "default_base_url": "http://localhost:1234/v1",
+      "capabilities": ["chat", "streaming", "tools", "native_anthropic", "local"],
+      "security_notes": [
+        "Keep LM_STUDIO_BASE_URL bound to localhost/loopback unless TLS and network ACLs are configured.",
+        "Validate tool-call schemas strictly; local models may emit malformed or heuristic tool text."
+      ]
+    },
+    {
+      "provider_id": "llamacpp",
+      "display_name": "llama.cpp Server (Local)",
+      "transport_type": "anthropic_messages",
+      "auth_mode": "local_no_key",
+      "credential_env": null,
+      "default_base_url": "http://localhost:8080/v1",
+      "capabilities": ["chat", "streaming", "tools", "native_anthropic", "local"],
+      "security_notes": [
+        "Keep LLAMACPP_BASE_URL bound to loopback; never expose unauthenticated local inference ports on 0.0.0.0.",
+        "Enforce bounded HTTP timeouts and max concurrency to prevent local OOM/CPU exhaustion."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3176 @@
+{
+  "schema_version": "1.0",
+  "verification_note": "Repository reachability and root LICENSE files were checked via sparse git inspection on 2026-12-14 across 309 unique submitted URLs (plus verified OWASP MASTG/MASVS and active upstream canonical URLs); runtime execution and live versions remain NOT TESTED.",
+  "entries": [
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "OWASP ZAP",
+      "url": "https://github.com/zaproxy/zaproxy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Web & API DAST scanner (former OWASP project; now independently stewarded under zaproxy)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "mobile_sec",
+      "name": "MobSF",
+      "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Automated static & dynamic mobile security analysis framework (Android, iOS, Windows)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast YAML-template-based vulnerability and misconfiguration scanner for authorized targets."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Nuclei Templates",
+      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Community YAML security detection templates for Nuclei."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "code_sast",
+      "name": "Semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "repo_status": "VERIFIED_REPO",
+      "license": "LGPL",
+      "osi_permissive": false,
+      "description": "Fast multi-language static analysis (SAST) engine for code security and custom rules."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "build_sca",
+      "name": "Trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "All-in-one vulnerability, misconfiguration, SBOM, and secret scanner for containers, IaC, and dependencies."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "code_secrets",
+      "name": "Gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "SAST secret scanner detecting API keys, tokens, and passwords in git repos and files."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "mobile_sec",
+      "name": "Frida",
+      "url": "https://github.com/frida/frida",
+      "repo_status": "VERIFIED_REPO",
+      "license": "wxWindows Library Licence, Version 3.1",
+      "osi_permissive": false,
+      "description": "Dynamic instrumentation toolkit for authorized Android/iOS runtime inspection."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "mobile_sec",
+      "name": "Objection",
+      "url": "https://github.com/sensepost/objection",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Frida-powered runtime mobile exploration toolkit for authorized security testing."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "mobile_sec",
+      "name": "JADX",
+      "url": "https://github.com/skylot/jadx",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Dex-to-Java decompiler for static Android APK reverse engineering."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "mobile_sec",
+      "name": "Apktool",
+      "url": "https://github.com/iBotPeaches/Apktool",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Reverse-engineering tool for decoding Android APK resources and smali."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "SQLMap",
+      "url": "https://github.com/sqlmapproject/sqlmap",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Automated SQL injection detection tool (strictly for authorized local/staging targets)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "api_fuzz",
+      "name": "Schemathesis",
+      "url": "https://github.com/schemathesis/schemathesis",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Property-based & stateful OpenAPI/GraphQL/gRPC API fuzzing and contract testing tool."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "api_fuzz",
+      "name": "RESTler",
+      "url": "https://github.com/microsoft/restler-fuzzer",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Stateful REST API fuzzing tool driven by OpenAPI/Swagger specifications."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "infra_tls",
+      "name": "Testssl.sh",
+      "url": "https://github.com/testssl/testssl.sh",
+      "repo_status": "VERIFIED_REPO",
+      "license": "LGPL",
+      "osi_permissive": false,
+      "description": "CLI scanner for SSL/TLS ciphers, protocols, and certificate flaws."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "standard_guide",
+      "name": "OWASP WSTG",
+      "url": "https://github.com/OWASP/wstg",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Attribution-ShareAlike 4.0 International",
+      "osi_permissive": false,
+      "description": "OWASP Web Security Testing Guide methodology and test cases."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "standard_guide",
+      "name": "OWASP MAS",
+      "url": "https://github.com/OWASP/mas",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted URL not found; OWASP Mobile Security guides now live at OWASP/owasp-mastg and OWASP/owasp-masvs."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "practice_lab",
+      "name": "OWASP crAPI",
+      "url": "https://github.com/OWASP/crAPI",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Completely Ridiculous API \u2014 deliberately vulnerable modern API lab for practice."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "practice_lab",
+      "name": "OWASP WebGoat",
+      "url": "https://github.com/WebGoat/WebGoat",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Deliberately insecure Java web application for hands-on AppSec training."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "directory",
+      "name": "Awesome OWASP Security Testing",
+      "url": "https://github.com/aks-builds/awesome-owasp-security-testing",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Maturity-tiered OWASP project index and SDLC pipeline security tool catalog."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Tints.dev",
+      "url": "https://github.com/TintsDev/tints.dev",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo unavailable/not found; verify official site/repo before use."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Huemint",
+      "url": "https://github.com/brandmark-io/huemint",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo unavailable/not found; verify official site/repo before use."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Open Color",
+      "url": "https://github.com/yeun/open-color",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source color scheme optimized for UI contrast and readability."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Radix Colors",
+      "url": "https://github.com/radix-ui/colors",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Accessible, multi-step UI color scale system with automatic dark-mode pairing."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "Tailwind CSS",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Utility-first CSS framework and curated color palette / @theme token system."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Material Color Utilities",
+      "url": "https://github.com/material-foundation/material-color-utilities",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Material Design 3 dynamic tonal color algorithm and HCT color-space library."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Leonardo",
+      "url": "https://github.com/adobe/leonardo",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Contrast-ratio-driven adaptive color palette generator for WCAG compliance."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Coolors (GitHub Org)",
+      "url": "https://github.com/coolors",
+      "repo_status": "ORG_URL_ONLY",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "GitHub organization URL (not a standalone repo); verify target repo/ToS."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Chroma.js",
+      "url": "https://github.com/gka/chroma.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "chroma.js - JavaScript library for color",
+      "osi_permissive": false,
+      "description": "Lightweight JavaScript library for color conversions, scales, and perceptual interpolation."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Color.js",
+      "url": "https://github.com/LeaVerou/color.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Modern CSS Color 4 / OKLCH / perceptual color manipulation library."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Open Props",
+      "url": "https://github.com/argyleink/open-props",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Supercharged CSS custom-property design tokens for colors, spacing, and typography."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "DaisyUI",
+      "url": "https://github.com/saadeghi/daisyui",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Tailwind CSS semantic component and theme preset system."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "Shadcn UI",
+      "url": "https://github.com/shadcn-ui/ui",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Accessible Radix/Base UI + Tailwind component registry with OKLCH semantic tokens."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "Ant Design",
+      "url": "https://github.com/ant-design/ant-design",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Enterprise React UI design system with rich data-entry and layout components."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "Primer CSS",
+      "url": "https://github.com/primer/css",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "GitHub's design system primitives, CSS utilities, and color tokens."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "design_system",
+      "name": "Spectrum CSS",
+      "url": "https://github.com/adobe/spectrum-css",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Adobe's Spectrum design system CSS implementation and design tokens."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Happy Hues",
+      "url": "https://github.com/owenvoke/happyhues",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo unavailable/not found; verify live site before use."
+    },
+    {
+      "pillar": "color_design",
+      "subcategory": "color_tokens",
+      "name": "Color Hunt (GitHub Org)",
+      "url": "https://github.com/Color-Hunt",
+      "repo_status": "ORG_URL_ONLY",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "GitHub organization URL (not a standalone repo); verify target repo/ToS."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_generator",
+      "name": "NeedIcons",
+      "url": "https://github.com/ashleyleslie1/needicons",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "AI icon pack generator web app (AGPL-3.0)."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_generator",
+      "name": "Icon Gen AI",
+      "url": "https://github.com/yauheniya-ai/icon-gen-ai",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source AI icon generator supporting SVG, PNG, and WebP outputs."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_generator",
+      "name": "Icon Gen AI Playground",
+      "url": "https://github.com/yauheniya-ai/icon-gen-ai-playground",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Interactive live preview playground for AI-generated icons."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_generator",
+      "name": "Icon Toolkit",
+      "url": "https://github.com/fermeridamagni/icon-toolkit",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Multi-platform icon generation toolkit across web, mobile, and desktop (GPL)."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "pwa_icons",
+      "name": "Faviforge",
+      "url": "https://github.com/akapetano/faviforge",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast SVG-to-app-icon and favicon generator CLI/utility."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "pwa_icons",
+      "name": "PWA Icons",
+      "url": "https://github.com/SivaramPg/pwa-icons",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Multi-platform PWA icon generator (no root license file detected)."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_tooling",
+      "name": "Fantasticon",
+      "url": "https://github.com/tancredi/fantasticon",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "SVG-to-icon-font generator with CSS/JSON mappings."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_library",
+      "name": "Iconify",
+      "url": "https://github.com/iconify/iconify",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Unified framework supporting 275,000+ open-source vector icons via SVG/JSON."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_library",
+      "name": "Lucide",
+      "url": "https://github.com/lucide-icons/lucide",
+      "repo_status": "VERIFIED_REPO",
+      "license": "ISC",
+      "osi_permissive": true,
+      "description": "Clean, tree-shakeable community fork of Feather SVG icons (ISC)."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_library",
+      "name": "Tabler Icons",
+      "url": "https://github.com/tabler/tabler-icons",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Over 5,000 customizable MIT-licensed SVG UI icons."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "icon_library",
+      "name": "Phosphor Icons",
+      "url": "https://github.com/phosphor-icons/core",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Flexible multi-weight SVG icon family (MIT)."
+    },
+    {
+      "pillar": "icons",
+      "subcategory": "pwa_icons",
+      "name": "PWA Manifest",
+      "url": "https://github.com/101arrowz/pwa-manifest",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Automatic app icon & web app manifest generator (no root license file detected)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "ai_qa",
+      "name": "BugScout",
+      "url": "https://github.com/mhmdtaha091/bugscout",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "AI automated website bug finder (no root license file detected)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "ai_qa",
+      "name": "BugHunter AI",
+      "url": "https://github.com/flerkenstudio/bughunter-ai",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI-assisted bug finding, reproduction, and fix workflow."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "ai_qa",
+      "name": "Repo-Aware Testing Agent",
+      "url": "https://github.com/akshit9162/repo-aware-testing-agent",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Repository-aware automated QA testing agent (no root license file detected)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "e2e_testing",
+      "name": "Playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Cross-browser E2E testing and browser automation framework (Chromium, Firefox, WebKit)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "e2e_testing",
+      "name": "Cypress",
+      "url": "https://github.com/cypress-io/cypress",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Frontend E2E and component testing runner with interactive time-travel debugging."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "unit_testing",
+      "name": "Vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast Vite-native unit and component test runner for JS/TS."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "unit_testing",
+      "name": "Jest",
+      "url": "https://github.com/jestjs/jest",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "JavaScript testing framework with mocking and snapshot support."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "static_lint",
+      "name": "ESLint",
+      "url": "https://github.com/eslint/eslint",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Pluggable static linter for JavaScript and TypeScript code quality/bugs."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "static_lint",
+      "name": "SonarQube",
+      "url": "https://github.com/SonarSource/sonarqube",
+      "repo_status": "VERIFIED_REPO",
+      "license": "LGPL",
+      "osi_permissive": false,
+      "description": "Static code quality, bug, and security hotspot analysis platform."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "observability",
+      "name": "Sentry",
+      "url": "https://github.com/getsentry/sentry",
+      "repo_status": "VERIFIED_REPO",
+      "license": "FSL (Non-OSI)",
+      "osi_permissive": false,
+      "description": "Runtime error and performance monitoring platform (FSL Non-OSI license)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "observability",
+      "name": "Bugsnag JS",
+      "url": "https://github.com/bugsnag/bugsnag-js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "JavaScript runtime error monitoring and diagnostics SDK."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "a11y_perf",
+      "name": "Lighthouse",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Automated Chrome audit tool for web performance, accessibility, SEO, and best practices."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "a11y_perf",
+      "name": "axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MPL-2.0",
+      "osi_permissive": true,
+      "description": "Industry-standard automated WCAG accessibility testing engine."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "component_testing",
+      "name": "Storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Isolated UI component workshop, visual documentation, and interaction testing."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "visual_regression",
+      "name": "Chromatic",
+      "url": "https://github.com/chromaui/chromatic",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo unavailable/not found; verify chromatic.com docs before use."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_testing",
+      "name": "k6",
+      "url": "https://github.com/grafana/k6",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Modern developer-centric load and performance testing tool (AGPL-3.0)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "mobile_testing",
+      "name": "Detox",
+      "url": "https://github.com/wix/Detox",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Gray-box E2E testing and automation framework for React Native apps."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "mobile_testing",
+      "name": "Appium",
+      "url": "https://github.com/appium/appium",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Cross-platform mobile UI automation framework for Android and iOS."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "test_quality",
+      "name": "E2E Test Smell Analyzer",
+      "url": "https://github.com/FelCon25/e2e-test-smell-analyzer",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Static AST analyzer detecting E2E test smells in Playwright/Cypress/Selenium (no root license)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "ai_qa",
+      "name": "Midscene",
+      "url": "https://github.com/web-infra-dev/midscene",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Vision-driven AI E2E testing and GUI agent across web, mobile, and desktop."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "standard_guide",
+      "name": "OWASP MASTG (Successor to OWASP/mas)",
+      "url": "https://github.com/OWASP/owasp-mastg",
+      "repo_status": "VERIFIED_REFERENCE",
+      "license": "CC-BY-SA-4.0 (verify upstream)",
+      "osi_permissive": false,
+      "description": "Official OWASP Mobile Application Security Testing Guide (referenced by awesome-owasp-security-testing)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "standard_guide",
+      "name": "OWASP MASVS",
+      "url": "https://github.com/OWASP/owasp-masvs",
+      "repo_status": "VERIFIED_REFERENCE",
+      "license": "CC-BY-SA-4.0 (verify upstream)",
+      "osi_permissive": false,
+      "description": "Official OWASP Mobile Application Security Verification Standard."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "git_scanner",
+      "name": "Gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast SAST secret scanner for git commits, diffs, and directories."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "git_scanner",
+      "name": "TruffleHog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Secret detection and optional live credential verification engine (AGPL-3.0)."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "ci_scanner",
+      "name": "GitGuardian ggshield",
+      "url": "https://github.com/GitGuardian/ggshield",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "CLI secret & IaC scanner covering 500+ secret types."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "pre_commit",
+      "name": "detect-secrets",
+      "url": "https://github.com/Yelp/detect-secrets",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Enterprise baseline-driven pre-commit secret scanner (.secrets.baseline)."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "documentation",
+      "name": "GitHub Docs (Secret Scanning)",
+      "url": "https://github.com/github/docs",
+      "repo_status": "VERIFIED_REPO",
+      "license": "CC-BY-4.0",
+      "osi_permissive": false,
+      "description": "Official GitHub Docs including secret scanning and push protection guides (CC-BY-4.0)."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "ci_scanner",
+      "name": "GitHub Secret Protection Action",
+      "url": "https://github.com/advanced-security/secret-protection",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; verify GitHub Secret Protection official docs."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "git_scanner",
+      "name": "Leakwatch",
+      "url": "https://github.com/HodeTech/leakwatch",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "API key and credential scanner utility."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "git_scanner",
+      "name": "Secret Guard",
+      "url": "https://github.com/taksh1507/secret-guard",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "API keys and password secret scanner utility."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "documentation",
+      "name": "GitGuardian API Security Best Practices",
+      "url": "https://github.com/GitGuardian/APISecurityBestPractices",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Creative Commons",
+      "osi_permissive": false,
+      "description": "API security & secret-management best-practices handbook (Creative Commons)."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "pre_commit",
+      "name": "git-secrets",
+      "url": "https://github.com/awslabs/git-secrets",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Pre-commit hook preventing AWS and custom credential commits."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "cli_platform",
+      "name": "GitHub CLI (Push Protection)",
+      "url": "https://github.com/cli/cli",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Official GitHub CLI supporting repo workflows and push-protection administration."
+    },
+    {
+      "pillar": "secret_scanning",
+      "subcategory": "ci_scanner",
+      "name": "Trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Vulnerability, IaC misconfiguration, SBOM, and secret scanner."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "notification_platform",
+      "name": "Novu",
+      "url": "https://github.com/novuhq/novu",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source unified notification infrastructure across email, SMS, push, and in-app."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_server",
+      "name": "ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "HTTP-based pub-sub push notification service for Android, iOS, web, and desktop."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_server",
+      "name": "Gotify Server",
+      "url": "https://github.com/gotify/server",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Self-hosted real-time WebSocket/REST notification server."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "notification_sdk",
+      "name": "Apprise",
+      "url": "https://github.com/caronc/apprise",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD",
+      "osi_permissive": true,
+      "description": "Unified Python notification library supporting 100+ services."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_sdk",
+      "name": "Firebase JS SDK",
+      "url": "https://github.com/firebase/firebase-js-sdk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Firebase Web SDK including FCM browser push messaging."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_sdk",
+      "name": "Firebase Admin Node SDK",
+      "url": "https://github.com/firebase/firebase-admin-node",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Backend Firebase Admin SDK for server-side FCM delivery and auth."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "mobile_push",
+      "name": "React Native Firebase",
+      "url": "https://github.com/invertase/react-native-firebase",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "React Native Firebase integration including FCM messaging."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "mobile_push",
+      "name": "FlutterFire",
+      "url": "https://github.com/firebase/flutterfire",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD",
+      "osi_permissive": true,
+      "description": "Official Flutter Firebase plugins including firebase_messaging."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_sdk",
+      "name": "OneSignal Website SDK",
+      "url": "https://github.com/OneSignal/OneSignal-Website-SDK",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Web push notification SDK for browsers via OneSignal."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "mobile_push",
+      "name": "OneSignal React Native SDK",
+      "url": "https://github.com/OneSignal/react-native-onesignal",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "React Native push notification SDK for OneSignal."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_sdk",
+      "name": "Web Push (Node)",
+      "url": "https://github.com/web-push-libs/web-push",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "RFC 8030/8291 VAPID Web Push library for Node.js (MIT)."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "browser_ui",
+      "name": "Push.js",
+      "url": "https://github.com/Nickersoft/push.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Lightweight wrapper for the browser Notifications API."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "realtime_push",
+      "name": "Mercure",
+      "url": "https://github.com/dunglas/mercure",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Real-time Server-Sent Events (SSE) push protocol & hub (AGPL-3.0)."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "backend_push",
+      "name": "Django Push Notifications",
+      "url": "https://github.com/jazzband/django-push-notifications",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Django app for APNs, FCM, and WebPush delivery."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "push_server",
+      "name": "GoRush",
+      "url": "https://github.com/appleboy/gorush",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Go push notification server supporting APNs, FCM, and HMS."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "notification_platform",
+      "name": "Dittofeed",
+      "url": "https://github.com/dittofeed/dittofeed",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source customer engagement and messaging workflow platform."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "notification_platform",
+      "name": "Laudspeaker",
+      "url": "https://github.com/laudspeaker/laudspeaker",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source event-driven customer notification & messaging platform."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "browser_ui",
+      "name": "React Hot Toast",
+      "url": "https://github.com/timolins/react-hot-toast",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Lightweight accessible toast notification library for React."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "browser_ui",
+      "name": "Sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Opinionated accessible toast component for React / shadcn/ui."
+    },
+    {
+      "pillar": "notifications",
+      "subcategory": "browser_ui",
+      "name": "Notistack",
+      "url": "https://github.com/iamhosseindhv/notistack",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Stacked snackbar notification system for React and MUI."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "image_moderation",
+      "name": "OpenModerate",
+      "url": "https://github.com/karammm/openmoderate-image-moderation",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Self-hosted image moderation service."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "NudeNet Video Moderation",
+      "url": "https://github.com/backblaze-b2-samples/nudenet-video-moderation",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Pre-publish ffmpeg frame-sampling + local ONNX NudeNet video moderation pipeline."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "SafeVision",
+      "url": "https://github.com/im-syn/SafeVision",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Image and video NSFW detection pipeline."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "NSFW Video Scanner",
+      "url": "https://github.com/keyvanakhyani/nsfw-video-scanner",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Frame-by-frame video NSFW scanner (no root license file detected)."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "Real-Time Content Moderation",
+      "url": "https://github.com/edinbula/real-time-content-moderation",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Real-time image and video content moderation (no root license file detected)."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "image_moderation",
+      "name": "Nudity Detector",
+      "url": "https://github.com/arritgashi/nudity-detector",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Two-model offline image moderation stack (NudeNet + Falconsai) returning ALLOW/REVIEW/BLOCK."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "NSFW Sherlock",
+      "url": "https://github.com/M1chlCZ/nsfw_sherlock",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Image and video moderation API (no root license file detected)."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "image_moderation",
+      "name": "Lychee NSFW Classification",
+      "url": "https://github.com/LycheeOrg/Lychee-NSFW-Classification",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Self-hosted NSFW classification service (AGPL)."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "video_moderation",
+      "name": "Video NSFW Detector",
+      "url": "https://github.com/hamidsalimigm/video-nsfw-detector",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Video NSFW classification utility (no root license file detected)."
+    },
+    {
+      "pillar": "media_moderation",
+      "subcategory": "waf_upload_security",
+      "name": "OWASP Core Rule Set",
+      "url": "https://github.com/coreruleset/coreruleset",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official ModSecurity/Coraza WAF rule set including multipart upload inspection."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "Better Profanity",
+      "url": "https://github.com/surge-ai/better-profanity",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; verify PyPI/maintainer repo."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "PurgoMalum",
+      "url": "https://github.com/rlawrence80/purgomalum",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; verify upstream project."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "Bad Words",
+      "url": "https://github.com/web-mech/badwords",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "JavaScript profanity filter utility (MIT)."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "Obscenity",
+      "url": "https://github.com/jo3l/obscenity",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; verify npm/upstream maintainer."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "Detoxify",
+      "url": "https://github.com/unitaryai/detoxify",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Pretrained NLP models for toxic/harassment comment classification."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "Perspective API Samples",
+      "url": "https://github.com/conversationai/perspectiveapi",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Google Jigsaw Perspective API samples and client integrations."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "OpenAI Cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Official examples including text moderation, guardrails, and evaluation patterns."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "e2ee_crypto",
+      "name": "libsignal (Signal Protocol)",
+      "url": "https://github.com/signalapp/libsignal",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Official Signal Protocol cryptographic library implementing X3DH and Double Ratchet (AGPL-3.0)."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "secure_messaging",
+      "name": "Matrix Synapse",
+      "url": "https://github.com/element-hq/synapse",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Matrix homeserver reference implementation (no root license file detected at checked root; verify LICENSE)."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "e2ee_crypto",
+      "name": "Matrix Rust SDK",
+      "url": "https://github.com/matrix-org/matrix-rust-sdk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Matrix client SDK in Rust with modern vodozemac E2EE support."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "e2ee_crypto",
+      "name": "MLS Implementations",
+      "url": "https://github.com/mlswg/mls-implementations",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "IETF Messaging Layer Security (RFC 9420) implementation and test-vector index."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "e2ee_crypto",
+      "name": "Olm",
+      "url": "https://github.com/matrix-org/olm",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "DEPRECATED (2024-07-31) Matrix Double Ratchet C/C++ library; use vodozemac or modern E2EE stacks instead."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "e2ee_crypto",
+      "name": "libsodium",
+      "url": "https://github.com/jedisct1/libsodium",
+      "repo_status": "VERIFIED_REPO",
+      "license": "ISC",
+      "osi_permissive": true,
+      "description": "Audited, portable modern cryptography library (AEAD, X25519, Ed25519, Argon2) under ISC."
+    },
+    {
+      "pillar": "text_moderation_and_e2ee",
+      "subcategory": "text_moderation",
+      "name": "01-ai Yi",
+      "url": "https://github.com/01-ai/Yi",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open-weights Yi LLM repository (Apache-2.0); may be prompted/fine-tuned for classification tasks."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Google ARTEMIS",
+      "url": "https://github.com/google/artemis",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Autonomous multimodal Android testing agent with MCP diagnostics and Logcat/screenshot capture."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Mobilerun",
+      "url": "https://github.com/droidrun/mobilerun",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source Android & iOS phone-use agent framework and MCP server."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Mobile Tester",
+      "url": "https://github.com/ilivinskyi/mobile-tester",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI-assisted mobile QA testing agent."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Agent Device",
+      "url": "https://github.com/aitoearn/agent-device",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI device automation framework."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Mobile Automator",
+      "url": "https://github.com/sh3lan93/mobile-automator",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "AI mobile testing automation framework."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "AgenTest",
+      "url": "https://github.com/arjun-vegeta/agenTest",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI mobile application testing tool."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_ai_agent",
+      "name": "Astra",
+      "url": "https://github.com/Echoxiawan/Astra",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "AI-assisted testing across Android, iOS, and web targets."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "web_ai_agent",
+      "name": "QA-Core",
+      "url": "https://github.com/sprintsynergyio/qa-core-agent",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Autonomous web QA testing agent."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "web_ai_agent",
+      "name": "Autonomous QA Agent",
+      "url": "https://github.com/iklymchuk/autonomous-qa-agent",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Autonomous QA testing agent (no root license file detected)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_suite",
+      "name": "Power SEO",
+      "url": "https://github.com/CyberCraftBD/power-seo",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI-assisted SEO toolkit."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_framework",
+      "name": "SEO Next.js Starter",
+      "url": "https://github.com/wangrunlin/seo-nextjs-starter",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Next.js SEO starter with sitemap and social metadata patterns."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_suite",
+      "name": "SEO Engine",
+      "url": "https://github.com/sushantkarn/SEO-engine",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "SEO toolkit covering AI crawlers, sitemaps, and metadata."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "geo_discovery",
+      "name": "Web Discovery",
+      "url": "https://github.com/hraness/web-discovery",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "SEO, sitemap, and AI discovery tooling."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_framework",
+      "name": "Better SEO JS",
+      "url": "https://github.com/0xMilord/better-seo-js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "JavaScript SEO, Open Graph, and JSON-LD helper library."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_framework",
+      "name": "Next SEO",
+      "url": "https://github.com/garmeeh/next-seo",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "SEO metadata management library for Next.js applications."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "sitemaps",
+      "name": "Next Sitemap",
+      "url": "https://github.com/iamvishnusankar/next-sitemap",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Automated XML sitemap and robots.txt generator for Next.js."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "sitemaps",
+      "name": "Sitemap.js",
+      "url": "https://github.com/ekalinin/sitemap.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Streaming XML sitemap generator for Node.js."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "open_graph",
+      "name": "Metascraper",
+      "url": "https://github.com/microlinkhq/metascraper",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Metadata and Open Graph / social preview extraction library."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_framework",
+      "name": "Jekyll SEO Tag",
+      "url": "https://github.com/jekyll/jekyll-seo-tag",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Jekyll plugin for Search, Open Graph, and JSON-LD tags."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_crawler",
+      "name": "Advertools",
+      "url": "https://github.com/eliasdabbas/advertools",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Python SEO crawler, robots/sitemap analyzer, and text/SERP toolkit."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "structured_data",
+      "name": "Spatie Schema.org",
+      "url": "https://github.com/spatie/schema-org",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fluent PHP builder for Schema.org JSON-LD structured data."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "geo_discovery",
+      "name": "Ultimate SEO GEO",
+      "url": "https://github.com/mykpono/ultimate-seo-geo",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AGENTS.md-compatible SEO & GEO/AEO audit and fix workflow."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "geo_discovery",
+      "name": "SEO Prompt Master",
+      "url": "https://github.com/umutxyp/Seo-Promt-Master",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Curated prompt suite for SEO and content auditing."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "geo_discovery",
+      "name": "llms.txt Specification",
+      "url": "https://github.com/AnswerDotAI/llms-txt",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Specification and tooling for /llms.txt AI-readable site summaries."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "structured_data",
+      "name": "Schema.org Vocabulary",
+      "url": "https://github.com/schemaorg/schemaorg",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Schema.org structured data vocabulary and schemas."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "structured_data",
+      "name": "JSON-LD (digitalbazaar)",
+      "url": "https://github.com/digitalbazaar/jsonld.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD",
+      "osi_permissive": true,
+      "description": "JavaScript implementation of JSON-LD 1.1 processing algorithms."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "open_graph",
+      "name": "Open Graph Protocol",
+      "url": "https://github.com/facebook/open-graph-protocol",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Open Graph Protocol specification repository (no root license file detected)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_framework",
+      "name": "Meta Tags (Rails)",
+      "url": "https://github.com/kpumuk/meta-tags",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "SEO and Open Graph meta tag helper for Ruby on Rails (no root license file detected)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "open_graph",
+      "name": "Vercel OG Image Generator",
+      "url": "https://github.com/vercel/og",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted URL unavailable/not found; @vercel/og lives inside vercel/next.js."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "open_graph",
+      "name": "React Share",
+      "url": "https://github.com/nygardk/react-share",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Social share button components for React (MIT)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "a11y_dom",
+      "name": "Ally.js",
+      "url": "https://github.com/medialize/ally.js",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "JavaScript library simplifying web accessibility and focus management (not a Share API polyfill)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "webmaster_api",
+      "name": "Google API Node.js Client",
+      "url": "https://github.com/googleapis/google-api-nodejs-client",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Node.js client supporting Google Search Console and Workspace APIs."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "webmaster_api",
+      "name": "Google Site Kit (WP)",
+      "url": "https://github.com/google/site-kit-wp",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Google WordPress plugin integrating Search Console and Analytics."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "webmaster_api",
+      "name": "IndexNow Protocol",
+      "url": "https://github.com/microsoft/indexnow",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; protocol documented at indexnow.org."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "webmaster_api",
+      "name": "Bing Webmaster Tools",
+      "url": "https://github.com/microsoft/bing-webmaster-tools",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "Submitted GitHub repo URL unavailable/not found; verify official Microsoft Bing Webmaster docs."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_crawler",
+      "name": "SEO Site Crawler",
+      "url": "https://github.com/siva01c/seo-tools",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source SEO site crawler and audit utilities."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "MCP Ads",
+      "url": "https://github.com/RoyAzran/mcp-ads",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Self-hostable multi-platform ads MCP server (Google, Meta, GA4, GSC, TikTok, LinkedIn) with paused-by-default campaign creation."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "Get MCP Ads (GitHub Org)",
+      "url": "https://github.com/get-mcp-ads",
+      "repo_status": "ORG_URL_ONLY",
+      "license": "NOT_VERIFIED",
+      "osi_permissive": false,
+      "description": "GitHub organization hosting standalone Apache-2.0 ads MCP servers (not a single repo)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "AdPort",
+      "url": "https://github.com/ynnickw/adport",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Multi-platform ads management MCP server (Apache-2.0)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "Ads MCP",
+      "url": "https://github.com/amekala/ads-mcp",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Hosted OAuth 2.1 remote ads MCP server creating paused-by-default campaigns across Google, Meta, TikTok, LinkedIn."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "MCP Marketing Suite",
+      "url": "https://github.com/mharnett/mcp-marketing-suite",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "MCP server suite for advertising and marketing analytics (MIT)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "Agentic Ads Studio",
+      "url": "https://github.com/masgant99/nalarin-agentic-ads-studio",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Agentic advertising workflow across Meta, Google, and TikTok (MIT)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "Paid Media MCP",
+      "url": "https://github.com/Pauesome/Paid-Media-MCP",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Paid media ads research and reporting MCP server (MIT)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "multi_platform_mcp",
+      "name": "Markifact MCP",
+      "url": "https://github.com/markifact/markifact-mcp",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Multi-platform marketing MCP server with human-in-the-loop write approvals (MIT)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "platform_mcp",
+      "name": "Meta Ads MCP Server",
+      "url": "https://github.com/getmcpads-com/meta-ads-mcp-server",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Standalone Meta Marketing API MCP server with read-first defaults (Apache-2.0)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "platform_mcp",
+      "name": "Google Ads MCP Server",
+      "url": "https://github.com/getmcpads-com/google-ads-mcp-server",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Standalone Google Ads API MCP server with writes disabled by default and GAQL validation (Apache-2.0)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "platform_mcp",
+      "name": "TikTok Ads MCP Server",
+      "url": "https://github.com/getmcpads-com/tiktok-ads-mcp-server",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Standalone TikTok Ads API MCP server with explicit write confirmations (Apache-2.0)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "official_sdk",
+      "name": "Google Ads Python Client",
+      "url": "https://github.com/googleads/google-ads-python",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Google Ads API Python client library (Apache-2.0)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "official_sdk",
+      "name": "Meta Marketing Business SDK",
+      "url": "https://github.com/facebook/facebook-python-business-sdk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Facebook Platform License (Verify terms)",
+      "osi_permissive": false,
+      "description": "Official Meta Business/Marketing API Python SDK (also supports Ad Library research; verify Facebook Platform License terms)."
+    },
+    {
+      "pillar": "ads_and_marketing_analytics",
+      "subcategory": "analytics_sdk",
+      "name": "Google Analytics Data Python Client",
+      "url": "https://github.com/googleapis/python-analytics-data",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Google Analytics Data (GA4) API Python client (Apache-2.0)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "programmatic_video",
+      "name": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Remotion License (Commercial restrictions; Non-OSI)",
+      "osi_permissive": false,
+      "description": "Create videos and MP4 renders programmatically using React and TypeScript (Remotion License: free for individuals/small teams <=3; commercial orgs require license)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "programmatic_video",
+      "name": "Motion Canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "TypeScript code-based vector animation editor with live preview (MIT)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "programmatic_video",
+      "name": "Manim Community",
+      "url": "https://github.com/ManimCommunity/manim",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Community-maintained Python mathematical and technical animation engine (MIT)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "programmatic_video",
+      "name": "3Blue1Brown Manim",
+      "url": "https://github.com/3b1b/manim",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Grant Sanderson's ManimGL engine for advanced programmatic math animations (MIT)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "video_editing",
+      "name": "MoviePy",
+      "url": "https://github.com/Zulko/moviepy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Python library for programmatic video editing, compositing, and audio/FFmpeg pipelines (MIT in LICENCE.txt)."
+    },
+    {
+      "pillar": "programmatic_video_and_animation",
+      "subcategory": "programmatic_video",
+      "name": "Remotion Video Creation",
+      "url": "https://github.com/bishaldan/remotion-video-creation",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "AI-assisted Remotion video generation template (no root license file detected)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "neural_tts",
+      "name": "Coqui TTS",
+      "url": "https://github.com/coqui-ai/TTS",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MPL-2.0 (code; check CPML weight terms)",
+      "osi_permissive": true,
+      "description": "Deep-learning TTS toolkit (code MPL-2.0; XTTS/other pretrained model weights may carry non-commercial CPML terms)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "neural_tts",
+      "name": "Kokoro TTS",
+      "url": "https://github.com/hexgrad/kokoro",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Lightweight, fast open-weights neural TTS engine (Apache-2.0)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "voice_cloning_tts",
+      "name": "F5-TTS",
+      "url": "https://github.com/SWivid/F5-TTS",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Flow-matching zero-shot speech synthesis (MIT; enforce explicit speaker consent on voice cloning)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "neural_tts",
+      "name": "Qwen3-TTS",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Multilingual neural voice generation model family (Apache-2.0)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "local_tts",
+      "name": "Piper TTS",
+      "url": "https://github.com/rhasspy/piper",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast, local offline neural TTS system built on ONNX/VITS (MIT)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "neural_tts",
+      "name": "Bark",
+      "url": "https://github.com/suno-ai/bark",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Transformer-based expressive text-to-audio/speech generator (MIT)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "neural_tts",
+      "name": "Parler-TTS",
+      "url": "https://github.com/huggingface/parler-tts",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Style-controlled natural-language-prompted TTS library (Apache-2.0)."
+    },
+    {
+      "pillar": "neural_tts_and_voice",
+      "subcategory": "tts_eval",
+      "name": "TTS Lab",
+      "url": "https://github.com/kommander/tts-lab",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Evaluation workbench for comparing multiple TTS models side by side (MIT)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "diffusion_workflow",
+      "name": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Node-based workflow engine for image, video, and audio diffusion models (GPL; audit third-party custom nodes before installing)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "diffusion_workflow",
+      "name": "Stable Diffusion WebUI",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Browser UI for text-to-image and image-to-image diffusion pipelines (AGPL)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "image_generation",
+      "name": "FLUX.1",
+      "url": "https://github.com/black-forest-labs/flux",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0 (code; separate weight terms)",
+      "osi_permissive": true,
+      "description": "Black Forest Labs FLUX.1 inference codebase (Apache-2.0 code; model weights such as FLUX.1-dev carry separate non-commercial terms)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "image_generation",
+      "name": "FLUX.2",
+      "url": "https://github.com/black-forest-labs/flux2",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0 (code; separate weight terms)",
+      "osi_permissive": true,
+      "description": "Black Forest Labs FLUX.2 image generation and editing codebase (Apache-2.0 code; verify separate model weight licenses)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "diffusion_sdk",
+      "name": "Hugging Face Diffusers",
+      "url": "https://github.com/huggingface/diffusers",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Standard Python library for diffusion image, video, and audio pipelines (Apache-2.0)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "video_generation",
+      "name": "Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open text-to-video and image-to-video generation models and inference code (Apache-2.0)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "video_generation",
+      "name": "Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open AI video generation foundation models and scripts (Apache-2.0)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "video_generation",
+      "name": "LTX-2",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0 (code; separate weight terms)",
+      "osi_permissive": true,
+      "description": "Audio-video synchronized generation repo (Apache-2.0 code; includes separate weight license files LICENSE-2 / LICENSE-2_x)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "video_generation",
+      "name": "LTX-Video",
+      "url": "https://github.com/Lightricks/LTX-Video",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "DiT-based text/image-to-video generation model and pipeline (Apache-2.0; verify weight terms)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "video_generation",
+      "name": "HunyuanVideo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Tencent Hunyuan Community License (Non-OSI; verify terms)",
+      "osi_permissive": false,
+      "description": "Large-scale video generation model (Tencent Hunyuan Community License \u2014 Non-OSI, territorial restrictions)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "talking_avatar",
+      "name": "EchoMimic",
+      "url": "https://github.com/antgroup/echomimic",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Audio-driven portrait animation pipeline (Apache-2.0; requires explicit likeness/voice consent)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "talking_avatar",
+      "name": "MuseTalk",
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Real-time audio-driven lip-sync and talking-face synthesis (MIT; requires explicit likeness consent)."
+    },
+    {
+      "pillar": "generative_image_and_video",
+      "subcategory": "talking_avatar",
+      "name": "SadTalker",
+      "url": "https://github.com/OpenTalker/SadTalker",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Single-image audio-driven talking-head video synthesis (Apache-2.0; requires explicit likeness consent)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "paas",
+      "name": "Coolify",
+      "url": "https://github.com/coollabsio/coolify",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Self-hostable Heroku/Netlify/Vercel alternative PaaS (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "paas",
+      "name": "Dokploy",
+      "url": "https://github.com/Dokploy/dokploy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open-source Docker-based deployment platform and PaaS (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "paas",
+      "name": "CapRover",
+      "url": "https://github.com/caprover/caprover",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Automated Docker/Swarm PaaS with built-in Nginx and Let's Encrypt (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "paas",
+      "name": "Dokku",
+      "url": "https://github.com/dokku/dokku",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Docker-powered mini-Heroku PaaS using git push deployments (MIT)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "server_panel",
+      "name": "1Panel",
+      "url": "https://github.com/1Panel-dev/1Panel",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Modern web-based Linux server & container management panel (GPL)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "container_ui",
+      "name": "Portainer",
+      "url": "https://github.com/portainer/portainer",
+      "repo_status": "VERIFIED_REPO",
+      "license": "zlib",
+      "osi_permissive": true,
+      "description": "Container management UI for Docker, Swarm, and Kubernetes (zlib; protect admin & docker.sock access)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "container_runtime",
+      "name": "Moby (Docker Engine)",
+      "url": "https://github.com/moby/moby",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open-source containerization platform and engine foundation (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "reverse_proxy",
+      "name": "Nginx Proxy Manager",
+      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Web GUI for managing Nginx reverse proxy hosts and SSL certs (MIT; restrict port 81 admin UI)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "reverse_proxy",
+      "name": "Caddy",
+      "url": "https://github.com/caddyserver/caddy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Extensible HTTPS-by-default web server and reverse proxy with automatic TLS (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "reverse_proxy",
+      "name": "Traefik",
+      "url": "https://github.com/traefik/traefik",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Cloud-native edge router and reverse proxy with dynamic service discovery (MIT; use read-only socket proxy)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "container_ops",
+      "name": "Watchtower",
+      "url": "https://github.com/containrrr/watchtower",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Automated Docker container base-image updater (Apache-2.0; avoid blind floating-tag updates in prod)."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "uptime_monitoring",
+      "name": "Uptime Kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Self-hosted monitoring and status-page tool (MIT; validate alert webhook targets against SSRF)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "baas_postgres",
+      "name": "Supabase",
+      "url": "https://github.com/supabase/supabase",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open-source Postgres developer platform with Auth, Storage, Edge Functions, and RLS (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "baas",
+      "name": "Appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD",
+      "osi_permissive": true,
+      "description": "Self-hosted Backend-as-a-Service for auth, databases, storage, and functions (BSD)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "baas",
+      "name": "PocketBase",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Single-binary Go backend with embedded SQLite, realtime subscriptions, and auth (MIT)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "graphql_baas",
+      "name": "Hasura GraphQL Engine",
+      "url": "https://github.com/hasura/graphql-engine",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Instant GraphQL/REST API layer over Postgres and databases with RBAC rules (Apache-2.0)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "data_platform",
+      "name": "Directus",
+      "url": "https://github.com/directus/directus",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MSCL-1.0-GPL (Non-OSI)",
+      "osi_permissive": false,
+      "description": "Headless CMS and data platform (MSCL-1.0-GPL \u2014 Non-OSI; review terms before commercial hosting)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "data_platform",
+      "name": "NocoDB",
+      "url": "https://github.com/nocodb/nocodb",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Multi-part LICENSE.md (verify commercial/AGPL terms)",
+      "osi_permissive": false,
+      "description": "Open-source Airtable-style no-code database platform (multi-part LICENSE.md; review commercial/AGPL terms)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "cache_datastore",
+      "name": "Redis",
+      "url": "https://github.com/redis/redis",
+      "repo_status": "VERIFIED_REPO",
+      "license": "RSALv2 / SSPLv1 / AGPLv3",
+      "osi_permissive": false,
+      "description": "In-memory data store and cache (Redis 8+ tri-licensed RSALv2 / SSPLv1 / AGPLv3; never expose unauthenticated on 0.0.0.0)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "object_storage",
+      "name": "MinIO",
+      "url": "https://github.com/minio/minio",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "High-performance S3-compatible object storage server (AGPL-3.0)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "error_tracking",
+      "name": "Sentry",
+      "url": "https://github.com/getsentry/sentry",
+      "repo_status": "VERIFIED_REPO",
+      "license": "FSL (Non-OSI)",
+      "osi_permissive": false,
+      "description": "Error tracking and performance monitoring platform (FSL Non-OSI license)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "dashboards",
+      "name": "Grafana",
+      "url": "https://github.com/grafana/grafana",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL",
+      "osi_permissive": false,
+      "description": "Observability dashboards, alerting, and telemetry visualization platform (AGPL-3.0)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "metrics",
+      "name": "Prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Time-series monitoring system and alerting engine (Apache-2.0; protect /metrics endpoints)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "error_tracking",
+      "name": "GlitchTip",
+      "url": "https://github.com/glitchtip/glitchtip",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE_AT_ROOT",
+      "osi_permissive": false,
+      "description": "Open-source Sentry-compatible error tracking platform (no root LICENSE file detected; verify package license)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "host_monitoring",
+      "name": "Netdata",
+      "url": "https://github.com/netdata/netdata",
+      "repo_status": "VERIFIED_REPO",
+      "license": "GPL",
+      "osi_permissive": false,
+      "description": "Real-time host and container performance monitoring agent (GPL; lock down public dashboard ports)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "container_logs",
+      "name": "Dozzle",
+      "url": "https://github.com/amir20/dozzle",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Lightweight real-time Docker log viewer (MIT; isolate behind auth + read-only socket proxy)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "host_monitoring",
+      "name": "Beszel",
+      "url": "https://github.com/henrygd/beszel",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Lightweight server resource monitoring hub and agent with Docker stats (MIT)."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "remote_adb_and_device_control",
+      "name": "scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Lightweight display and input mirroring for Android devices connected over USB ADB or local TCP/IP."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "remote_adb_and_device_control",
+      "name": "Android Agent MCP",
+      "url": "https://github.com/ef-code/android-agent-mcp",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Local MCP server enabling authorized AI agents to control an Android device over ADB with visible scrcpy mirroring and bounded logcat."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "remote_adb_and_device_control",
+      "name": "OpenDroid Remote",
+      "url": "https://github.com/hihumanzone/opendroid_remote",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Browser-only Chromium WebUSB + WebCodecs + ya-webadb remote-control client running upstream scrcpy directly over local USB."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "remote_adb_and_device_control",
+      "name": "Screen Remote",
+      "url": "https://github.com/XRSec/Screen-Remote",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Android remote device screen and management tooling over local/authorized debug sessions."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "remote_adb_and_device_control",
+      "name": "SpockAdb",
+      "url": "https://github.com/WahdanZ/SpockAdb",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Android Studio / IntelliJ IDEA plugin for ADB workflows (cache clear, storage, logcat, debug timeline) plus built-in MCP server."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "mobile_ui_and_benchmarking",
+      "name": "Maestro",
+      "url": "https://github.com/mobile-dev-inc/maestro",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Declarative mobile UI automation and E2E testing framework for Android and iOS flows."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "mobile_ui_and_benchmarking",
+      "name": "Android Performance Samples",
+      "url": "https://github.com/android/performance-samples",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Android Macrobenchmark, Baseline Profiles, and JankStats sample repository for startup and frame-jank testing."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "tracing_memory_and_network_inspection",
+      "name": "Perfetto",
+      "url": "https://github.com/google/perfetto",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Google open-source system profiling, CPU/GPU trace capture, and Android app trace analysis suite."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "tracing_memory_and_network_inspection",
+      "name": "LeakCanary",
+      "url": "https://github.com/square/leakcanary",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Debug-only Android memory leak detection library tracking retained objects and heap dumps (`debugImplementation`)."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "tracing_memory_and_network_inspection",
+      "name": "Chucker",
+      "url": "https://github.com/ChuckerTeam/chucker",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "In-app OkHttp HTTP(S) inspector (`debugImplementation` paired with `library-no-op` release artifact and header redaction)."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "crash_anr_and_vitals_monitoring",
+      "name": "Firebase Android SDK",
+      "url": "https://github.com/firebase/firebase-android-sdk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Firebase Android SDK including Crashlytics crash reporting and Firebase Performance Monitoring."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "crash_anr_and_vitals_monitoring",
+      "name": "Android Performance Skills",
+      "url": "https://github.com/AmolPardeshi99/android-performance-skills",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Agent skills and triage playbooks for diagnosing Android ANRs, main-thread jank, and LeakCanary memory leaks."
+    },
+    {
+      "pillar": "android_diagnostics_and_performance",
+      "subcategory": "crash_anr_and_vitals_monitoring",
+      "name": "PerfScout",
+      "url": "https://github.com/dee2604/perfScout",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Modular Android performance SDK monitoring CPU, RAM, GPU, startup time, crash/ANR callbacks, StrictMode, and frame jank."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "web_recon_and_parameter_discovery",
+      "name": "OWASP Hunting",
+      "url": "https://github.com/OWASP/OWASP-Hunting",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Curated non-executable security testing reference spanning 65 vulnerability categories, attack vectors, and payload methodology."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "NucleiFuzzer",
+      "url": "https://github.com/0xKayala/NucleiFuzzer",
+      "repo_status": "VERIFIED_REPO",
+      "license": "NONE",
+      "osi_permissive": false,
+      "description": "Pipeline wrapper chaining ParamSpider, Waybackurls, Katana, Gauplus, Hakrawler, uro, httpx, and Nuclei fuzzing templates (no root LICENSE file)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Web-vuln-scanner (feadal)",
+      "url": "https://github.com/feadal/Web-vuln-scanner",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Python active OWASP Top 10 scanner (30 non-destructive checks, optional Playwright SPA crawl, OAST, YAML templates, SARIF export)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Web Vulnerability Scanner (twgnr)",
+      "url": "https://github.com/twgnr/web-vulnerability-scanner",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Lightweight Python non-destructive URL security scanner and authorized SSH server CVE/EOL auditor with explicit consent prompt."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "web_recon_and_parameter_discovery",
+      "name": "ParamSpider",
+      "url": "https://github.com/devanshbatham/ParamSpider",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Mines historical URLs and parameterized endpoints from Wayback Machine archives for authorized surface mapping."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "web_recon_and_parameter_discovery",
+      "name": "Arjun",
+      "url": "https://github.com/s0md3v/Arjun",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL-3.0",
+      "osi_permissive": false,
+      "description": "HTTP parameter discovery suite for identifying hidden query/body parameters (AGPL-3.0 copyleft; CLI/dev use only, do not embed in proprietary servers)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "web_recon_and_parameter_discovery",
+      "name": "Katana",
+      "url": "https://github.com/projectdiscovery/katana",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "ProjectDiscovery web crawling and spidering framework with standard/headless modes, JS/OpenAPI parsing, and scope filtering."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "web_recon_and_parameter_discovery",
+      "name": "httpx (ProjectDiscovery)",
+      "url": "https://github.com/projectdiscovery/httpx",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast multi-purpose HTTP probing toolkit built on retryablehttp supporting URL/host/CIDR probing and smart protocol fallback."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "OpenRedireX",
+      "url": "https://github.com/devanshbatham/OpenRedireX",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Concurrent URL fuzzer for detecting open redirect vulnerabilities via FUZZ placeholder substitution on authorized targets."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Dalfox",
+      "url": "https://github.com/hahwul/dalfox",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Rust-based XSS vulnerability scanner and parameter analyzer supporting DOM/AST verification, SARIF output, and MCP server mode."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_dast",
+      "name": "Burp Suite Extensions (PortSwigger)",
+      "url": "https://github.com/PortSwigger",
+      "repo_status": "ORG_URL_ONLY",
+      "license": "ORG_URL_ONLY",
+      "osi_permissive": false,
+      "description": "PortSwigger GitHub organization hosting Burp Suite extensions, BApp tooling, and web security research repositories (evaluate per extension license)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "Lighthouse CI",
+      "url": "https://github.com/GoogleChrome/lighthouse-ci",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Automates running, storing, and asserting Google Lighthouse performance/accessibility budgets in CI pipelines."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "sitespeed.io",
+      "url": "https://github.com/sitespeedio/sitespeed.io",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Open-source web performance monitoring suite measuring Core Web Vitals, browser timings, and video visual metrics."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "WebPageTest (Submitted GitHub Path)",
+      "url": "https://github.com/WebPageTest/webpagetest",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Old WebPageTest path not found at time of probe; official maintained repository lives at https://github.com/catchpoint/WebPageTest."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "WebPageTest (Catchpoint Official)",
+      "url": "https://github.com/catchpoint/WebPageTest",
+      "repo_status": "VERIFIED_REPO",
+      "license": "PolyForm-Shield-1.0.0 (Non-OSI)",
+      "osi_permissive": false,
+      "description": "Official WebPageTest engine under PolyForm Shield 1.0.0 non-compete license (not OSI-permissive for competing hosted offerings)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "web-vitals",
+      "url": "https://github.com/GoogleChrome/web-vitals",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official lightweight library (~2K) for measuring real-user Core Web Vitals (LCP, INP, CLS, TTFB, FCP) in browsers."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "lighthouse-check-action",
+      "url": "https://github.com/mfrachet/lighthouse-check-action",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "GitHub Action repository unavailable/removed at time of probe (prefer official GoogleChrome/lighthouse-ci)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "chrome-performance",
+      "url": "https://github.com/GoogleChrome/chrome-performance",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Repository unavailable/not found under GoogleChrome/chrome-performance at time of probe."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "HTTP Archive (Legacy Archive)",
+      "url": "https://github.com/HTTPArchive/httparchive",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Deprecated legacy HTTP Archive repository; actively maintained successor is HTTPArchive/httparchive.org."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "web_performance_and_vitals",
+      "name": "HTTP Archive (httparchive.org Successor)",
+      "url": "https://github.com/HTTPArchive/httparchive.org",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Active Astro-based web application powering HTTPArchive.org web telemetry reports."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "image_and_media_optimization",
+      "name": "Squoosh",
+      "url": "https://github.com/GoogleChromeLabs/squoosh",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Client-side image compression web app (WebP, AVIF, MozJPEG, OxiPNG) executing locally without server uploads."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "image_and_media_optimization",
+      "name": "sharp (Submitted Path)",
+      "url": "https://github.com/sharp/sharp",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Wrong GitHub org path sharp/sharp; official active libvips Node-API package is hosted at https://github.com/lovell/sharp."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "image_and_media_optimization",
+      "name": "sharp (Official lovell/sharp)",
+      "url": "https://github.com/lovell/sharp",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "High-speed Node-API image processing powered by libvips for resizing and WebP/AVIF conversion (enforce pixel/memory limits on untrusted inputs)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "image_and_media_optimization",
+      "name": "imgproxy",
+      "url": "https://github.com/imgproxy/imgproxy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Fast standalone image proxy server in Go/libvips supporting signed URLs, SSRF IP restrictions, and on-the-fly AVIF/WebP optimization."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "image_and_media_optimization",
+      "name": "libheif",
+      "url": "https://github.com/strukturag/libheif",
+      "repo_status": "VERIFIED_REPO",
+      "license": "LGPL-3.0 (examples MIT)",
+      "osi_permissive": false,
+      "description": "HEIF/AVIF codec library under LGPL-3.0 (example wrappers MIT); validate bounds on untrusted image uploads."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Locust",
+      "url": "https://github.com/locustio/locust",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Python developer-friendly scalable load testing framework using programmable user behaviors."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Apache JMeter",
+      "url": "https://github.com/apache/jmeter",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Open-source JVM load and protocol performance testing suite for HTTP, JDBC, gRPC, and enterprise APIs."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Artillery",
+      "url": "https://github.com/artilleryio/artillery",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MPL-2.0 + BSL-1.1 (Azure)",
+      "osi_permissive": false,
+      "description": "Modern load & smoke testing platform (core MPL-2.0; Azure modules carry BSL-1.1 commercial/non-production restrictions)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Gatling",
+      "url": "https://github.com/gatling/gatling",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "High-throughput code-first load testing engine (Java/Kotlin/Scala/JS SDKs) for HTTP and backend performance validation."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Fortio",
+      "url": "https://github.com/fortio/fortio",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Go load-testing library, server, and CLI originally built for Istio measuring exact latency histograms and QPS."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Vegeta",
+      "url": "https://github.com/tsenart/vegeta",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Go HTTP load testing CLI and library designed to sustain constant request rates against authorized staging endpoints."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Slow Network Simulator",
+      "url": "https://github.com/undergroundwires/slow-network-simulator",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Submitted repository unavailable/not found at time of probe."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Newman",
+      "url": "https://github.com/postmanlabs/newman",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Postman CLI collection runner for executing automated API regression suites in CI/CD."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "load_and_api_testing",
+      "name": "Bruno",
+      "url": "https://github.com/usebruno/bruno",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Git-friendly offline-first open-source API client storing collections locally as plain `.bru` files without cloud lock-in."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "database_benchmarking",
+      "name": "pgbench (GitHub Org/Short URL)",
+      "url": "https://github.com/pgbench",
+      "repo_status": "ORG_URL_ONLY",
+      "license": "ORG_URL_ONLY",
+      "osi_permissive": false,
+      "description": "Non-repo organization/short URL; official `pgbench` utility ships upstream inside PostgreSQL (`postgres/postgres`)."
+    },
+    {
+      "pillar": "self_hosted_baas_and_data",
+      "subcategory": "analytical_datastore",
+      "name": "ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Column-oriented SQL analytical DBMS for real-time telemetry, logs, traces, and high-concurrency OLAP workloads."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "browser_automation_and_scraping",
+      "name": "Checkly CLI (Submitted Path)",
+      "url": "https://github.com/checkly/cli",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Old path checkly/cli not found; official active Checkly Monitoring-as-Code CLI is at https://github.com/checkly/checkly-cli."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "browser_automation_and_scraping",
+      "name": "Checkly CLI",
+      "url": "https://github.com/checkly/checkly-cli",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Monitoring-as-Code TypeScript CLI integrating Playwright synthetic checks and alerts."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "browser_automation_and_scraping",
+      "name": "Selenium",
+      "url": "https://github.com/SeleniumHQ/selenium",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "W3C WebDriver cross-browser automation standard for legacy & multi-browser E2E testing grids."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "browser_automation_and_scraping",
+      "name": "chrome-launcher",
+      "url": "https://github.com/GoogleChrome/chrome-launcher",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Node library used by Lighthouse/DevTools to locate and spawn clean Chrome instances programmatically."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "browser_automation_and_scraping",
+      "name": "Puppeteer",
+      "url": "https://github.com/puppeteer/puppeteer",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Official Chrome/Firefox JavaScript automation library over Chrome DevTools Protocol and WebDriver BiDi."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "crawlers_and_extraction",
+      "name": "Colly",
+      "url": "https://github.com/gocolly/colly",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Fast Go scraping and site-crawling framework (enforce `robots.txt`, rate limits, and SSRF allowlists)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "crawlers_and_extraction",
+      "name": "Scrapy",
+      "url": "https://github.com/scrapy/scrapy",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD-3-Clause",
+      "osi_permissive": true,
+      "description": "Established Python crawling and structured data extraction framework (`ROBOTSTXT_OBEY = True`, concurrent throttling)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "crawlers_and_extraction",
+      "name": "Crawl4AI",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "LLM-friendly async web crawler converting rendered pages into clean Markdown/JSON (guard against prompt injection & SSRF)."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "crawlers_and_extraction",
+      "name": "Browser-Use (Submitted Path)",
+      "url": "https://github.com/unclecode/Browser-Use",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Old path unclecode/Browser-Use not found; official repository lives at https://github.com/browser-use/browser-use."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "crawlers_and_extraction",
+      "name": "Browser-Use (Official)",
+      "url": "https://github.com/browser-use/browser-use",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "AI agent browser automation library (enforce human confirmation on sensitive mutations and isolate untrusted DOM content)."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "ios_device_bridge",
+      "name": "idb (iOS Development Bridge)",
+      "url": "https://github.com/facebook/idb",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Meta gRPC automation CLI/daemon for managing iOS simulators and authorized iOS devices."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "mobile_test_infra",
+      "name": "Android Test (ATS Submitted Path)",
+      "url": "https://github.com/google/android-test",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Submitted path google/android-test not found at time of probe."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "mobile_animation_perf",
+      "name": "Lottie Android",
+      "url": "https://github.com/airbnb/lottie-android",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Airbnb vector animation renderer for Android (test heavy compositions for frame drops and memory churn)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "visual_regression_and_responsive",
+      "name": "Argos",
+      "url": "https://github.com/argos-ci/argos",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "CI visual regression testing platform integrating Playwright, Cypress, and Storybook screenshot diffs."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "visual_regression_and_responsive",
+      "name": "jest-image-snapshot",
+      "url": "https://github.com/americanexpress/jest-image-snapshot",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Jest matcher by American Express performing pixel/SSIM visual regression assertions on rendered UI captures."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "visual_regression_and_responsive",
+      "name": "Responsively App",
+      "url": "https://github.com/responsively-org/responsively-app",
+      "repo_status": "VERIFIED_REPO",
+      "license": "AGPL-3.0",
+      "osi_permissive": false,
+      "description": "Desktop multi-viewport mirrored preview browser under AGPL-3.0 copyleft (local QA preview usage; do not embed)."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "recon_attack_surface",
+      "name": "OWASP Amass",
+      "url": "https://github.com/OWASP/Amass",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "OWASP external attack surface mapping and DNS/ASN asset discovery suite for authorized scope inventories."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_sca",
+      "name": "OWASP Dependency-Check (Submitted Path)",
+      "url": "https://github.com/OWASP/Dependency-Check",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Moved repository path OWASP/Dependency-Check; active official repository lives at https://github.com/dependency-check/DependencyCheck."
+    },
+    {
+      "pillar": "security",
+      "subcategory": "test_sca",
+      "name": "OWASP Dependency-Check (Official)",
+      "url": "https://github.com/dependency-check/DependencyCheck",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "OWASP software composition analysis (SCA) scanner checking Java/.NET/JS/Python dependencies against NVD CVEs."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "sitemap_generators",
+      "name": "stevenvachon/sitemap",
+      "url": "https://github.com/stevenvachon/sitemap",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Submitted repository unavailable/not found at time of probe."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "seo_auditing",
+      "name": "Ahrefs Site Audit",
+      "url": "https://github.com/ahrefs/ahrefs-site-audit",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Submitted repository unavailable/not found at time of probe."
+    },
+    {
+      "pillar": "seo_geo_and_discovery",
+      "subcategory": "link_integrity_auditing",
+      "name": "lychee",
+      "url": "https://github.com/lycheeverse/lychee",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Fast async Rust broken-link checker validating Markdown, HTML, and documentation URLs in CI."
+    },
+    {
+      "pillar": "self_hosted_paas_and_proxy",
+      "subcategory": "cloud_iac",
+      "name": "AWS CDK",
+      "url": "https://github.com/awslabs/aws-cdk",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "AWS Cloud Development Kit defining cloud infrastructure as strongly typed TypeScript/Python/Java/Go code."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "telemetry_ingestion_relay",
+      "name": "Sentry Relay",
+      "url": "https://github.com/getsentry/relay",
+      "repo_status": "VERIFIED_REPO",
+      "license": "FSL-1.1-Apache-2.0",
+      "osi_permissive": false,
+      "description": "Sentry event ingestion proxy/PII-scrubbing relay service licensed under FSL-1.1 (non-OSI; converts to Apache-2.0 after 2 years)."
+    },
+    {
+      "pillar": "self_hosted_observability",
+      "subcategory": "opentelemetry_pipeline",
+      "name": "OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Apache-2.0",
+      "osi_permissive": true,
+      "description": "Vendor-neutral CNCF collector receiving, scrubbing, batching, and exporting traces, metrics, and logs."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_navigation_and_webview",
+      "name": "go_router (flutter/packages)",
+      "url": "https://github.com/flutter/packages/tree/main/packages/go_router",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD-3-Clause",
+      "osi_permissive": true,
+      "description": "Official Flutter declarative router supporting central route registries, deep linking, redirection guards, and nested shell navigation."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_navigation_and_webview",
+      "name": "webview_flutter (flutter/packages)",
+      "url": "https://github.com/flutter/packages/tree/main/packages/webview_flutter",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD-3-Clause",
+      "osi_permissive": true,
+      "description": "Official Flutter WebView plugin backing centralized in-app Browser Pages with single-controller-per-widget lifecycle discipline."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_architecture",
+      "name": "Starter Architecture Flutter Firebase",
+      "url": "https://github.com/bizz84/starter_architecture_flutter_firebase",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Riverpod-based Flutter & Firebase reference architecture demonstrating layered services, routing, and reusable widgets."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_architecture",
+      "name": "Flutter Samples",
+      "url": "https://github.com/flutter/samples",
+      "repo_status": "VERIFIED_REPO",
+      "license": "BSD-3-Clause",
+      "osi_permissive": true,
+      "description": "Official Flutter sample applications illustrating adaptive UI, navigation, platform channels, and state management patterns."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_architecture",
+      "name": "Riverpod",
+      "url": "https://github.com/rrousselGit/riverpod",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Compile-safe Flutter/Dart reactive caching and dependency-injection state framework encouraging centralized provider reuse."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "flutter_architecture",
+      "name": "Very Good CLI",
+      "url": "https://github.com/VeryGoodOpenSource/very_good_cli",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Very Good Ventures Dart/Flutter project scaffolding and test-coverage CLI enforcing clean modular architecture."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "react_and_rn_navigation",
+      "name": "React Router",
+      "url": "https://github.com/remix-run/react-router",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "Declarative routing library for React web apps supporting centralized route tables, nested layouts, and history preservation."
+    },
+    {
+      "pillar": "mobile_and_autonomous_qa",
+      "subcategory": "react_and_rn_navigation",
+      "name": "React Navigation",
+      "url": "https://github.com/react-navigation/react-navigation",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT (per-package LICENSE)",
+      "osi_permissive": true,
+      "description": "Standard routing and navigation suite for React Native/Expo apps (stacks, tabs, drawers, deep linking, centralized navigator config)."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "react_3d_rendering",
+      "name": "React Three Fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "repo_status": "VERIFIED_REPO",
+      "license": "MIT",
+      "osi_permissive": true,
+      "description": "React reconciler for Three.js enabling declarative, reusable 3D scenes with React hooks and shared lifecycle management."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "static_analysis_legacy_path",
+      "name": "SonarQube (Submitted sonar-source/sonarqube)",
+      "url": "https://github.com/sonar-source/sonarqube",
+      "repo_status": "UNAVAILABLE_OR_NOT_FOUND",
+      "license": "UNAVAILABLE",
+      "osi_permissive": false,
+      "description": "Hyphenated path not found; official SonarQube repository (SonarSource/sonarqube) is already verified in this catalog."
+    },
+    {
+      "pillar": "qa_testing",
+      "subcategory": "code_quality_and_linting",
+      "name": "JSLint",
+      "url": "https://github.com/douglascrockford/JSLint",
+      "repo_status": "VERIFIED_REPO",
+      "license": "Unlicense",
+      "osi_permissive": true,
+      "description": "Douglas Crockford's strict JavaScript static code quality checker (modern repo dedicated to public domain via Unlicense)."
+    }
+  ]
+}

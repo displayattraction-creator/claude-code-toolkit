@@ -15,5 +15,6 @@ A **distinct product capability** connected to—but separate from—the 18 secu
 - [GEO, AEO, AIO & SXO](geo-aeo-aio-sxo.md) — Evidence-based discoverability, answer extraction, UX, and optional/emerging `llms.txt`.
 - [ASO & App-to-Website Discovery](aso-discovery.md) — Apple App Store & Google Play metadata, deep links, and truthful claims.
 - [Legal, Privacy, Trust & Support Drafts](legal-trust-drafts.md) — Draft-only page inventory requiring developer confirmation and legal review.
+- [Open Graph, Schema.org, GEO & Webmaster APIs](open-graph-schema-and-webmaster-apis.md) — Social/OG tags, XSS-safe JSON-LD, AI crawler separation, `/llms.txt`, and Search Console/IndexNow credential hygiene.
 
 See also: `scripts/seo_audit.py` (read-only local static audit) and `templates/seo-report.md`.

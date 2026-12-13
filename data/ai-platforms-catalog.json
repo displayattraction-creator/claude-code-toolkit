@@ -1,0 +1,1717 @@
+{
+  "schema_version": "1.0",
+  "verification_note": "Official AI platform URLs categorized into 12 functional groups with duplicates normalized (framer.com, udio.com, and cross-category tools tagged via categories array). Live endpoint reachability, account tiers, and pricing remain NOT TESTED; verify on live vendor sites before paid adoption.",
+  "categories": {
+    "ai_chatbots_and_assistants": {
+      "title": "AI Chatbots & Assistants",
+      "purpose": "General reasoning, architecture dialogue, debugging Q&A, and multi-model interactive chat consultation."
+    },
+    "ai_research_and_planning": {
+      "title": "AI Research & Planning",
+      "purpose": "Source-backed deep research, academic paper synthesis, web search APIs for agents, visual diagrams, and project scoping."
+    },
+    "ai_coding_and_app_development": {
+      "title": "AI Coding & App Development",
+      "purpose": "AI IDEs, full-stack app generators, UI component prototyping, coding workspaces, and developer API consoles."
+    },
+    "ai_website_and_ui_ux_design": {
+      "title": "AI Website & UI/UX Design",
+      "purpose": "Wireframing, sitemaps, design systems, visual layout inspiration, and responsive site builders."
+    },
+    "ai_image_generation": {
+      "title": "AI Image Generation",
+      "purpose": "Image synthesis, vector/brand artwork, upscaling, and visual concept asset generation (verify commercial terms before production)."
+    },
+    "ai_video_generation": {
+      "title": "AI Video Generation",
+      "purpose": "Text-to-video, avatar presenters, video editing, and product walkthrough generation."
+    },
+    "ai_voice_and_tts": {
+      "title": "AI Voice & TTS",
+      "purpose": "Neural speech synthesis, conversational voice agents, dubbing, and narration (require explicit speaker consent for cloning)."
+    },
+    "ai_music_generation": {
+      "title": "AI Music Generation",
+      "purpose": "AI music composition, instrumental stems, and soundtracks (verify commercial licensing per vendor)."
+    },
+    "ai_automation_and_agents": {
+      "title": "AI Automation & Agents",
+      "purpose": "Visual workflow automation, multi-step AI agent builders, webhook orchestration, and SaaS integration."
+    },
+    "ai_models_and_api_platforms": {
+      "title": "AI Models & API Platforms",
+      "purpose": "Hosted inference endpoints, model hubs, local LLM runners, and multi-provider API routing."
+    },
+    "ai_documents_and_presentations": {
+      "title": "AI Documents & Presentations",
+      "purpose": "Slide deck generation, document Q&A, PDF analysis, and collaborative workspace writing assistants."
+    },
+    "ai_business_and_marketing": {
+      "title": "AI Business & Marketing",
+      "purpose": "SEO research, content optimization, CRM workflows, social analytics, and ad creative testing."
+    }
+  },
+  "entries": [
+    {
+      "id": "ai-platform-001",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants",
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Flagship conversational AI for system architecture, responsive UI/UX planning, coding review, and image generation."
+    },
+    {
+      "id": "ai-platform-002",
+      "name": "Google Gemini",
+      "url": "https://gemini.google.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Google conversational AI suited for Google ecosystem, Android/Firebase integration, and multimodal research."
+    },
+    {
+      "id": "ai-platform-003",
+      "name": "Claude",
+      "url": "https://claude.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Anthropic assistant suited for long-context code analysis, architecture critique, and security review."
+    },
+    {
+      "id": "ai-platform-004",
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Microsoft web AI assistant for Microsoft ecosystem workflows and general web-grounded queries."
+    },
+    {
+      "id": "ai-platform-005",
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants",
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Citation-grounded AI answer engine for verifying up-to-date documentation, CVEs, and technical references."
+    },
+    {
+      "id": "ai-platform-006",
+      "name": "Grok",
+      "url": "https://grok.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "xAI conversational assistant useful for alternative technical viewpoints and real-time topic summaries."
+    },
+    {
+      "id": "ai-platform-007",
+      "name": "DeepSeek Chat",
+      "url": "https://chat.deepseek.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Reasoning and coding-focused assistant useful for algorithm design and technical troubleshooting."
+    },
+    {
+      "id": "ai-platform-008",
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Mistral AI web assistant for European-hosted/open-weight model reasoning and multilingual Q&A."
+    },
+    {
+      "id": "ai-platform-009",
+      "name": "Meta AI",
+      "url": "https://www.meta.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Meta web assistant powered by Llama models for general brainstorming and fast queries."
+    },
+    {
+      "id": "ai-platform-010",
+      "name": "Poe",
+      "url": "https://poe.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Multi-model chat aggregator allowing side-by-side prompting across multiple hosted LLMs."
+    },
+    {
+      "id": "ai-platform-011",
+      "name": "You.com",
+      "url": "https://you.com/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants",
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Web-connected AI search and research assistant combining live web results with custom research modes."
+    },
+    {
+      "id": "ai-platform-012",
+      "name": "Duck.ai",
+      "url": "https://duck.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "no_login_tier",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "DuckDuckGo privacy-oriented web interface for querying multiple chat models without account tracking."
+    },
+    {
+      "id": "ai-platform-013",
+      "name": "Pi",
+      "url": "https://pi.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Inflection AI conversational assistant designed for clear dialogue and structured explanations."
+    },
+    {
+      "id": "ai-platform-014",
+      "name": "Character.AI",
+      "url": "https://character.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Persona-based conversational platform (consumer entertainment/roleplay; not for engineering verification)."
+    },
+    {
+      "id": "ai-platform-015",
+      "name": "Qwen Chat",
+      "url": "https://chat.qwen.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Alibaba Cloud web interface for Qwen text, coding, and multimodal models."
+    },
+    {
+      "id": "ai-platform-016",
+      "name": "Z.ai Chat",
+      "url": "https://chat.z.ai/",
+      "primary_category": "ai_chatbots_and_assistants",
+      "categories": [
+        "ai_chatbots_and_assistants"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Z.ai web chat interface for GLM reasoning and coding assistance."
+    },
+    {
+      "id": "ai-platform-017",
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Google source-grounded notebook that synthesizes uploaded project docs, PDFs, and specs with inline citations."
+    },
+    {
+      "id": "ai-platform-018",
+      "name": "Consensus",
+      "url": "https://consensus.app/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Academic search engine synthesizing findings directly from peer-reviewed scientific literature."
+    },
+    {
+      "id": "ai-platform-019",
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Structured AI research assistant for literature reviews and empirical data extraction."
+    },
+    {
+      "id": "ai-platform-020",
+      "name": "SciSpace",
+      "url": "https://scispace.com/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Scientific paper reader and research explainer for understanding dense equations and technical papers."
+    },
+    {
+      "id": "ai-platform-021",
+      "name": "Exa",
+      "url": "https://exa.ai/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "api_key_for_api",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Semantic neural web search engine and API built for AI agents needing clean, relevant web context."
+    },
+    {
+      "id": "ai-platform-022",
+      "name": "Tavily",
+      "url": "https://tavily.com/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "api_key_for_api",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Agent-focused web search and extraction API optimized for LLM RAG pipelines and fact grounding."
+    },
+    {
+      "id": "ai-platform-023",
+      "name": "Genspark",
+      "url": "https://www.genspark.ai/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI search and synthesis workspace generating custom structured research summaries."
+    },
+    {
+      "id": "ai-platform-024",
+      "name": "Manus",
+      "url": "https://manus.im/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Autonomous web research and task execution workspace for multi-step planning deliverables."
+    },
+    {
+      "id": "ai-platform-025",
+      "name": "Napkin AI",
+      "url": "https://www.napkin.ai/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Converts text notes and technical plans into clean editable diagrams, flowcharts, and infographics."
+    },
+    {
+      "id": "ai-platform-026",
+      "name": "Gamma",
+      "url": "https://gamma.app/",
+      "primary_category": "ai_research_and_planning",
+      "categories": [
+        "ai_research_and_planning",
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI presentation, doc, and project-deck generator for structured architecture or stakeholder briefings."
+    },
+    {
+      "id": "ai-platform-027",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_subscription",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "GitHub IDE coding assistant, PR reviewer, and agentic workspace tooling."
+    },
+    {
+      "id": "ai-platform-028",
+      "name": "Claude Code (Web)",
+      "url": "https://claude.ai/code",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Anthropic web interface for agentic repository exploration, diffs, and code review."
+    },
+    {
+      "id": "ai-platform-029",
+      "name": "Cursor",
+      "url": "https://cursor.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI-native code editor for codebase indexing, multi-file edits, and agent workflows."
+    },
+    {
+      "id": "ai-platform-030",
+      "name": "Windsurf",
+      "url": "https://windsurf.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Agentic AI IDE with Cascade context-aware code generation and terminal assistance."
+    },
+    {
+      "id": "ai-platform-031",
+      "name": "Replit",
+      "url": "https://replit.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Cloud IDE and app prototyping environment for browser-based coding and deployment."
+    },
+    {
+      "id": "ai-platform-032",
+      "name": "Bolt.new",
+      "url": "https://bolt.new/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "In-browser WebContainer full-stack web app builder for rapid UI and prototype scaffolding."
+    },
+    {
+      "id": "ai-platform-033",
+      "name": "Lovable",
+      "url": "https://lovable.dev/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Full-stack React/Supabase web application builder driven by conversational UI specs."
+    },
+    {
+      "id": "ai-platform-034",
+      "name": "v0 by Vercel",
+      "url": "https://v0.app/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Vercel generative UI builder producing React, Tailwind CSS, and shadcn/ui component layouts."
+    },
+    {
+      "id": "ai-platform-035",
+      "name": "Firebase Studio",
+      "url": "https://firebase.studio/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Google cloud workspace for full-stack and Firebase/Flutter/web app prototyping with Gemini."
+    },
+    {
+      "id": "ai-platform-036",
+      "name": "BLACKBOX AI",
+      "url": "https://www.blackbox.ai/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Developer code search, snippet generation, and debugging web chat assistant."
+    },
+    {
+      "id": "ai-platform-037",
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Web prototyping console and API key portal for Gemini models, structured outputs, and system prompts."
+    },
+    {
+      "id": "ai-platform-038",
+      "name": "OpenAI Platform",
+      "url": "https://platform.openai.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development",
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_api_key",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Developer dashboard, API docs, Responses/Chat docs, and usage controls for OpenAI models."
+    },
+    {
+      "id": "ai-platform-039",
+      "name": "Anthropic Console",
+      "url": "https://console.anthropic.com/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development",
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_api_key",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Developer workbench, prompt evaluator, and API documentation portal for Claude models."
+    },
+    {
+      "id": "ai-platform-040",
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development",
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Unified multi-provider LLM router providing single-API access and pricing/context specs across models."
+    },
+    {
+      "id": "ai-platform-041",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "primary_category": "ai_coding_and_app_development",
+      "categories": [
+        "ai_coding_and_app_development",
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Open ML hub hosting model cards, datasets, Spaces demos, weights licenses, and Inference Providers."
+    },
+    {
+      "id": "ai-platform-042",
+      "name": "Figma AI",
+      "url": "https://www.figma.com/ai/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Figma native UI design intelligence for wireframes, design systems, layer naming, and prototypes."
+    },
+    {
+      "id": "ai-platform-043",
+      "name": "Canva AI",
+      "url": "https://www.canva.com/ai/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Visual design suite with AI layout generation, brand templates, and graphic editing."
+    },
+    {
+      "id": "ai-platform-044",
+      "name": "Uizard",
+      "url": "https://uizard.io/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "UI wireframing tool converting sketches and text prompts into editable app/web mockups."
+    },
+    {
+      "id": "ai-platform-045",
+      "name": "Visily",
+      "url": "https://www.visily.ai/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Fast UI wireframe and diagram editor built for product teams prototyping screens without deep Figma expertise."
+    },
+    {
+      "id": "ai-platform-046",
+      "name": "Framer",
+      "url": "https://framer.com/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Interactive web design and publishing platform with AI layout generation and responsive breakpoints."
+    },
+    {
+      "id": "ai-platform-047",
+      "name": "Webflow AI",
+      "url": "https://webflow.com/ai",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Visual web CMS and layout builder with AI section generation and responsive styling."
+    },
+    {
+      "id": "ai-platform-048",
+      "name": "Relume",
+      "url": "https://www.relume.io/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI sitemap and wireframe builder exporting structured component layouts to Figma and Webflow."
+    },
+    {
+      "id": "ai-platform-049",
+      "name": "Builder.io",
+      "url": "https://builder.io/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Visual headless CMS and Figma-to-code platform supporting React/Next.js component workflows."
+    },
+    {
+      "id": "ai-platform-050",
+      "name": "Diagram",
+      "url": "https://www.diagram.com/",
+      "primary_category": "ai_website_and_ui_ux_design",
+      "categories": [
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "info_site",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Figma-acquired AI design tooling suite (Automator/Magician/Genius) for design-system automation."
+    },
+    {
+      "id": "ai-platform-051",
+      "name": "Midjourney",
+      "url": "https://midjourney.com/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "subscription_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "High-aesthetic generative image platform accessible via web interface for visual art direction."
+    },
+    {
+      "id": "ai-platform-052",
+      "name": "Leonardo.Ai",
+      "url": "https://leonardo.ai/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Web creative suite for controlled AI images, game textures, and style-consistent assets."
+    },
+    {
+      "id": "ai-platform-053",
+      "name": "Ideogram",
+      "url": "https://ideogram.ai/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Generative image tool strong at accurate in-image typography, logos, and poster compositions."
+    },
+    {
+      "id": "ai-platform-054",
+      "name": "Adobe Firefly",
+      "url": "https://firefly.adobe.com/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Adobe commercially-oriented generative image and vector fill studio."
+    },
+    {
+      "id": "ai-platform-055",
+      "name": "Bing Image Creator",
+      "url": "https://www.bing.com/images/create",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Microsoft free-tier web image generator powered by DALL-E / GPT image models."
+    },
+    {
+      "id": "ai-platform-056",
+      "name": "Playground",
+      "url": "https://playground.com/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Template-driven graphic and image generation canvas for social and brand visuals."
+    },
+    {
+      "id": "ai-platform-057",
+      "name": "Recraft",
+      "url": "https://www.recraft.ai/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Design-centric AI tool generating editable SVG vectors, icon sets, and brand-consistent illustrations."
+    },
+    {
+      "id": "ai-platform-058",
+      "name": "Krea AI",
+      "url": "https://www.krea.ai/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Real-time AI canvas, upscaler, and visual style trainer for iterative artwork."
+    },
+    {
+      "id": "ai-platform-059",
+      "name": "Tensor.Art",
+      "url": "https://tensor.art/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Online Stable Diffusion / FLUX model hosting and LoRA inference playground (inspect model licenses)."
+    },
+    {
+      "id": "ai-platform-060",
+      "name": "Civitai",
+      "url": "https://civitai.com/",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Community checkpoint/LoRA registry; enforce strict NSFW/model-license filtering before any lookup."
+    },
+    {
+      "id": "ai-platform-061",
+      "name": "Freepik AI",
+      "url": "https://www.freepik.com/ai",
+      "primary_category": "ai_image_generation",
+      "categories": [
+        "ai_image_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Freepik AI image/mockup studio alongside licensed stock icons and vectors."
+    },
+    {
+      "id": "ai-platform-062",
+      "name": "Runway",
+      "url": "https://runwayml.com/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Generative video studio (Gen-3/Gen-4) for text-to-video, video-to-video, and motion control."
+    },
+    {
+      "id": "ai-platform-063",
+      "name": "Kling AI",
+      "url": "https://klingai.com/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI video synthesis platform supporting high-motion text-to-video and image-to-video generation."
+    },
+    {
+      "id": "ai-platform-064",
+      "name": "Luma Labs (Dream Machine)",
+      "url": "https://lumalabs.ai/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Luma AI platform for Dream Machine video synthesis and 3D scene capture."
+    },
+    {
+      "id": "ai-platform-065",
+      "name": "Pika",
+      "url": "https://pika.art/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Generative short-form video editor with scene effects and object modification."
+    },
+    {
+      "id": "ai-platform-066",
+      "name": "Hailuo AI",
+      "url": "https://hailuoai.video/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "MiniMax AI video generator for cinematic character consistency and prompt-to-video clips."
+    },
+    {
+      "id": "ai-platform-067",
+      "name": "HeyGen",
+      "url": "https://www.heygen.com/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI avatar presenter and video translation platform (verify likeness/consent policy)."
+    },
+    {
+      "id": "ai-platform-068",
+      "name": "Synthesia",
+      "url": "https://www.synthesia.io/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "subscription_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Enterprise training and explainer video studio with licensed virtual presenters."
+    },
+    {
+      "id": "ai-platform-069",
+      "name": "CapCut",
+      "url": "https://www.capcut.com/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Cross-platform video editor with AI captions, background removal, and short-form templates."
+    },
+    {
+      "id": "ai-platform-070",
+      "name": "InVideo",
+      "url": "https://invideo.io/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Script-to-video marketing and explainer video generator with stock media integration."
+    },
+    {
+      "id": "ai-platform-071",
+      "name": "VEED",
+      "url": "https://www.veed.io/",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Browser video editor featuring AI subtitling, dubbing, and screen-recording workflows."
+    },
+    {
+      "id": "ai-platform-072",
+      "name": "Adobe Firefly Video",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "primary_category": "ai_video_generation",
+      "categories": [
+        "ai_video_generation"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Adobe Firefly product portal covering generative image, audio, and video extension tools."
+    },
+    {
+      "id": "ai-platform-073",
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Neural speech synthesis, conversational voice agents, SFX, and dubbing API/studio."
+    },
+    {
+      "id": "ai-platform-074",
+      "name": "PlayHT",
+      "url": "https://play.ht/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Low-latency streaming text-to-speech and voice API platform."
+    },
+    {
+      "id": "ai-platform-075",
+      "name": "Resemble AI",
+      "url": "https://www.resemble.ai/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Enterprise custom TTS synthesis paired with audio deepfake/watermark detection tools."
+    },
+    {
+      "id": "ai-platform-076",
+      "name": "Cartesia",
+      "url": "https://www.cartesia.ai/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_api_key",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Ultra-low-latency Sonic voice API engineered for real-time conversational agents."
+    },
+    {
+      "id": "ai-platform-077",
+      "name": "Speechify",
+      "url": "https://speechify.com/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Accessibility and document text-to-speech reader plus voiceover studio."
+    },
+    {
+      "id": "ai-platform-078",
+      "name": "Murf AI",
+      "url": "https://murf.ai/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Studio voiceover editor for product walkthroughs, e-learning, and timed narration."
+    },
+    {
+      "id": "ai-platform-079",
+      "name": "Fish Audio",
+      "url": "https://fish.audio/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Multilingual TTS and open-model voice platform supporting speech synthesis."
+    },
+    {
+      "id": "ai-platform-080",
+      "name": "NaturalReaders",
+      "url": "https://www.naturalreaders.com/",
+      "primary_category": "ai_voice_and_tts",
+      "categories": [
+        "ai_voice_and_tts"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Browser/document reader and commercial TTS generator for accessibility and narration."
+    },
+    {
+      "id": "ai-platform-081",
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "primary_category": "ai_music_generation",
+      "categories": [
+        "ai_music_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Prompt-driven full song and vocal composition platform (check tier for commercial rights)."
+    },
+    {
+      "id": "ai-platform-082",
+      "name": "Udio",
+      "url": "https://www.udio.com/",
+      "primary_category": "ai_music_generation",
+      "categories": [
+        "ai_music_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI music generator with fine-grained section extension and genre control."
+    },
+    {
+      "id": "ai-platform-083",
+      "name": "Stable Audio",
+      "url": "https://stableaudio.com/",
+      "primary_category": "ai_music_generation",
+      "categories": [
+        "ai_music_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Stability AI generative music and sound-effect platform based on diffusion audio models."
+    },
+    {
+      "id": "ai-platform-084",
+      "name": "AIVA",
+      "url": "https://www.aiva.ai/",
+      "primary_category": "ai_music_generation",
+      "categories": [
+        "ai_music_generation"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI soundtrack composer exporting MIDI/stems for games, film, and background scores."
+    },
+    {
+      "id": "ai-platform-085",
+      "name": "n8n",
+      "url": "https://n8n.io/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "self_host_or_cloud",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Source-available fair-code workflow automation engine with native AI agent nodes and self-hosting."
+    },
+    {
+      "id": "ai-platform-086",
+      "name": "Zapier",
+      "url": "https://zapier.com/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_mcp",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "SaaS automation and Zapier MCP connector bridging thousands of business apps."
+    },
+    {
+      "id": "ai-platform-087",
+      "name": "Make",
+      "url": "https://www.make.com/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Visual scenario automation platform for API/webhook orchestration across SaaS apps."
+    },
+    {
+      "id": "ai-platform-088",
+      "name": "Dify",
+      "url": "https://dify.ai/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "self_host_or_cloud",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Open-source LLMOps platform for visual RAG pipelines, prompt management, and agent workflows."
+    },
+    {
+      "id": "ai-platform-089",
+      "name": "Flowise",
+      "url": "https://flowiseai.com/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "self_host_or_cloud",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Open-source drag-and-drop builder for LangChain agent flows, tool calling, and RAG."
+    },
+    {
+      "id": "ai-platform-090",
+      "name": "Langflow",
+      "url": "https://www.langflow.org/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "self_host_or_cloud",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Visual Python/LangChain workflow studio for authoring and serving multi-agent AI pipelines."
+    },
+    {
+      "id": "ai-platform-091",
+      "name": "Relevance AI",
+      "url": "https://relevanceai.com/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "No-code multi-agent workforce and bulk data enrichment automation platform."
+    },
+    {
+      "id": "ai-platform-092",
+      "name": "Activepieces",
+      "url": "https://www.activepieces.com/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "self_host_or_cloud",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Open-source MIT workflow automation alternative with TypeScript pieces and AI triggers."
+    },
+    {
+      "id": "ai-platform-093",
+      "name": "Bardeen",
+      "url": "https://www.bardeen.ai/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "extension_and_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Browser-extension automation runner for repetitive CRM/research extraction inside Chrome."
+    },
+    {
+      "id": "ai-platform-094",
+      "name": "Lindy",
+      "url": "https://www.lindy.ai/",
+      "primary_category": "ai_automation_and_agents",
+      "categories": [
+        "ai_automation_and_agents"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Managed AI assistant builder automating calendar, email, and triage workflows."
+    },
+    {
+      "id": "ai-platform-095",
+      "name": "Replicate",
+      "url": "https://replicate.com/",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Cloud API platform for running open-source image, video, audio, and LLM containers."
+    },
+    {
+      "id": "ai-platform-096",
+      "name": "fal.ai",
+      "url": "https://fal.ai/",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "optional_for_browse",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Low-latency serverless inference API specialized for media diffusion and real-time AI models."
+    },
+    {
+      "id": "ai-platform-097",
+      "name": "Ollama",
+      "url": "https://ollama.com/",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "no_login_for_cli",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Local CLI runtime and model library for running open-weight LLMs offline on developer machines."
+    },
+    {
+      "id": "ai-platform-098",
+      "name": "LM Studio",
+      "url": "https://lmstudio.ai/",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "no_login_desktop",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Desktop GUI and OpenAI-compatible local server for running GGUF/MLX open models locally."
+    },
+    {
+      "id": "ai-platform-099",
+      "name": "GroqCloud Console",
+      "url": "https://console.groq.com/",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_and_api_key",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Ultra-fast LPU inference cloud API platform and developer playground for open LLMs."
+    },
+    {
+      "id": "ai-platform-100",
+      "name": "Google Cloud Vertex AI",
+      "url": "https://cloud.google.com/vertex-ai",
+      "primary_category": "ai_models_and_api_platforms",
+      "categories": [
+        "ai_models_and_api_platforms"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "gcp_account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Enterprise GCP ML platform hosting Gemini, Imagen, Veo, and managed model endpoints."
+    },
+    {
+      "id": "ai-platform-101",
+      "name": "Beautiful.ai",
+      "url": "https://www.beautiful.ai/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Smart-template slide generator maintaining automatic alignment and visual layout rules."
+    },
+    {
+      "id": "ai-platform-102",
+      "name": "Canva",
+      "url": "https://www.canva.com/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations",
+        "ai_website_and_ui_ux_design"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Design, presentation, and visual document workspace with team templates and exports."
+    },
+    {
+      "id": "ai-platform-103",
+      "name": "Notion AI",
+      "url": "https://www.notion.so/product/ai",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Embedded workspace AI for summarizing PRDs, wikis, action items, and project databases."
+    },
+    {
+      "id": "ai-platform-104",
+      "name": "Microsoft 365",
+      "url": "https://www.microsoft365.com/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Microsoft Office suite and Copilot portal for Word, Excel, PowerPoint, and Outlook workflows."
+    },
+    {
+      "id": "ai-platform-105",
+      "name": "SlidesAI",
+      "url": "https://www.slidesai.io/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Google Slides / PowerPoint add-on converting outlines and text briefs into slide decks."
+    },
+    {
+      "id": "ai-platform-106",
+      "name": "Tome",
+      "url": "https://www.tome.app/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "AI storytelling and visual presentation format builder for sales and product narratives."
+    },
+    {
+      "id": "ai-platform-107",
+      "name": "ChatPDF",
+      "url": "https://www.chatpdf.com/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "optional_or_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Browser tool for uploading public/non-sensitive PDFs and asking cited Q&A questions."
+    },
+    {
+      "id": "ai-platform-108",
+      "name": "Humata",
+      "url": "https://www.humata.ai/",
+      "primary_category": "ai_documents_and_presentations",
+      "categories": [
+        "ai_documents_and_presentations"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Document analysis portal for summarizing and querying lengthy technical or legal PDFs."
+    },
+    {
+      "id": "ai-platform-109",
+      "name": "Jasper",
+      "url": "https://www.jasper.ai/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "subscription_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Enterprise marketing copy and campaign content platform anchored on brand voice guidelines."
+    },
+    {
+      "id": "ai-platform-110",
+      "name": "Copy.ai",
+      "url": "https://www.copy.ai/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "GTM workflow platform automating marketing briefs, outreach copy, and sales enablement."
+    },
+    {
+      "id": "ai-platform-111",
+      "name": "Writesonic",
+      "url": "https://writesonic.com/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "SEO article, landing-page copy, and AI search visibility content platform."
+    },
+    {
+      "id": "ai-platform-112",
+      "name": "AdCreative.ai",
+      "url": "https://www.adcreative.ai/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "subscription_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Performance ad banner, social creative, and conversion-oriented copy generator."
+    },
+    {
+      "id": "ai-platform-113",
+      "name": "Predis.ai",
+      "url": "https://www.predis.ai/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Automated social media carousel, reel, and campaign scheduling generator."
+    },
+    {
+      "id": "ai-platform-114",
+      "name": "HubSpot AI",
+      "url": "https://www.hubspot.com/artificial-intelligence",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "info_or_crm_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "HubSpot CRM Breeze AI portal for marketing automation, service routing, and sales insights."
+    },
+    {
+      "id": "ai-platform-115",
+      "name": "Semrush",
+      "url": "https://www.semrush.com/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_recommended",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "SEO keyword research, backlink auditing, competitor analytics, and site health platform."
+    },
+    {
+      "id": "ai-platform-116",
+      "name": "Surfer SEO",
+      "url": "https://surferseo.com/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "subscription_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "SERP-driven content editor, keyword clustering, and on-page SEO scoring tool."
+    },
+    {
+      "id": "ai-platform-117",
+      "name": "Ocoya",
+      "url": "https://www.ocoya.com/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": true,
+      "auth_expected": "account_required",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Social media copywriting, creative templating, and multi-channel scheduling workspace."
+    },
+    {
+      "id": "ai-platform-118",
+      "name": "Brandwatch",
+      "url": "https://www.brandwatch.com/",
+      "primary_category": "ai_business_and_marketing",
+      "categories": [
+        "ai_business_and_marketing"
+      ],
+      "browser_consultable": false,
+      "auth_expected": "enterprise_account",
+      "verification_status": "USER_PROVIDED_OFFICIAL_URL",
+      "live_reachability": "NOT_TESTED",
+      "role_summary": "Enterprise social listening, consumer intelligence, and brand sentiment analytics platform."
+    }
+  ]
+}

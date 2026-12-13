@@ -33,14 +33,14 @@ python --version
 
 ### Option A: Clone with Git (Recommended)
 ```bash
-git clone https://github.com/rajputravisingh08/ai-security-engineer.git
-cd ai-security-engineer
+git clone https://github.com/displayattraction-creator/claude-code-toolkit.git
+cd claude-code-toolkit
 ```
 
-### Option B: Download Release ZIP (`v1.0.0`)
-1. Open https://github.com/rajputravisingh08/ai-security-engineer/releases/tag/v1.0.0.
-2. Download **`Source code (zip)`** (`https://github.com/rajputravisingh08/ai-security-engineer/archive/refs/tags/v1.0.0.zip`).
-3. Extract the archive and rename the extracted folder to `ai-security-engineer`.
+### Option B: Download Release ZIP
+1. Open https://github.com/displayattraction-creator/claude-code-toolkit.
+2. Click **Code -> Download ZIP**.
+3. Extract the archive and copy the toolkit folder (for example into your agent's `ai-security-engineer/` skill directory).
 
 > **Important:** Always copy the **entire** `ai-security-engineer/` directory—including `SKILL.md` and its sibling folders (`references/`, `checklists/`, `scripts/`, `templates/`, `data/`, `docs/`)—so relative paths inside `SKILL.md` resolve properly.
 

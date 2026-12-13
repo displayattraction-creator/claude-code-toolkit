@@ -1,6 +1,6 @@
 # AI Security Engineer
 
-[![Validate](https://github.com/rajputravisingh08/ai-security-engineer/actions/workflows/validate.yml/badge.svg)](https://github.com/rajputravisingh08/ai-security-engineer/actions/workflows/validate.yml)
+[![Validate](https://github.com/displayattraction-creator/claude-code-toolkit/actions/workflows/validate.yml/badge.svg)](https://github.com/displayattraction-creator/claude-code-toolkit/actions/workflows/validate.yml)
 
 **AI Security Engineer** is an open-source, modular skill and Python 3.9+ offline toolkit that enables AI coding agents to act as both **Software Developer** and **Autonomous Application Security Engineer**.
 
@@ -33,9 +33,9 @@ Requires **Python 3.9+** (standard library only for all bundled scripts). See [d
 
 1. **Clone via Git:**
    ```bash
-   git clone https://github.com/rajputravisingh08/ai-security-engineer.git
+   git clone https://github.com/displayattraction-creator/claude-code-toolkit.git
    ```
-   Or download the ZIP archive directly from `https://github.com/rajputravisingh08/ai-security-engineer` (**Code -> Download ZIP**).
+   Or download the ZIP archive directly from `https://github.com/displayattraction-creator/claude-code-toolkit` (**Code -> Download ZIP**).
 2. Copy the entire `ai-security-engineer/` folder (preserving `SKILL.md` and sibling directories) into your coding agent's skill directory above.
 3. Start a new agent session so the skill is discovered.
 
@@ -71,6 +71,12 @@ python scripts/structure_validator.py .
 python scripts/agent_capability_registry.py --validate
 python scripts/billing_provider_registry.py --validate
 python scripts/skill_playbook_registry.py --validate
+python scripts/validate_llm_proxy.py
+python scripts/public_apis_catalog.py --validate
+python scripts/ui_ecosystem_catalog.py --validate
+python scripts/engineering_tooling_catalog.py --validate
+python scripts/ai_platforms_catalog.py --validate
+python scripts/mcp_and_skill_audit.py . --fail-on-unicode
 ```
 
 ## Supported Technologies & Known Limitations
@@ -87,11 +93,19 @@ python scripts/skill_playbook_registry.py --validate
 - **Sharing:** Ready-to-use launch notes are available in [docs/launch-announcement.md](docs/launch-announcement.md).
 
 ## License & Maintainer
-- **Maintainer:** Ravi Pratap Singh (`@rajputravisingh08`)
+- **Maintainer:** Display Attraction (`@displayattraction-creator`) — `displayattraction@gmail.com`
+- **Repository:** [github.com/displayattraction-creator/claude-code-toolkit](https://github.com/displayattraction-creator/claude-code-toolkit)
 - **License:** Licensed under the [Apache License 2.0](LICENSE).
 
 ## Cross-Cutting Product Architecture
 - **[Universal Product Architect (UPA)](references/universal-product-architect/README.md)** — Cross-platform product classification, UI/UX page/screen specification, folder/database/hosting architecture, and 22-section blueprint generator ([templates/project-blueprint.md](templates/project-blueprint.md)).
 - **[UI Reliability Engineer (UIRE)](references/ui-reliability-engineer/README.md)** — Interaction state machine, double-click & idempotency protection, granular loading, API race conditions, form/auth/OTP protection, upload/payment reliability, and accessibility ([templates/reliability-audit.md](templates/reliability-audit.md)).
-- **[Human-Centered UI & Design System Engineer (HCUI)](references/human-centered-ui-engineer/README.md)** — User psychology, familiar patterns, strict gradient policy, semantic color tokens, WCAG 2.2 accessibility, and developer design rationale ([templates/design-system-template.md](templates/design-system-template.md)).
-- **[Autonomous Research & Browser Intelligence Engineer (ARBIE)](references/autonomous-research-browser-intelligence/README.md)** — Always-active research evaluation, project mode detection, licensed image discovery, external AI consultation, and token optimization ([templates/asset-manifest-template.json](templates/asset-manifest-template.json)).
+- **[Human-Centered UI & Design System Engineer (HCUI)](references/human-centered-ui-engineer/README.md)** — User psychology, familiar patterns, strict gradient policy, OKLCH/semantic color tokens, React/shadcn/Base-vs-Radix composition, WCAG 2.2 accessibility, offline UI ecosystem discovery (`scripts/ui_ecosystem_catalog.py`), and developer design rationale ([templates/design-system-template.md](templates/design-system-template.md)).
+- **[Autonomous Research & Browser Intelligence Engineer (ARBIE)](references/autonomous-research-browser-intelligence/README.md)** — Always-active research evaluation, project mode detection, licensed image discovery, 12-category external AI browser consultation (`scripts/ai_platforms_catalog.py`), and token optimization ([templates/asset-manifest-template.json](templates/asset-manifest-template.json)).
+- **[LLM Proxy, Multi-Provider Routing & Gateway Engineering](references/llm-proxy-gateway/README.md)** — Multi-provider LLM proxy architecture, tiered routing, 3-layer rate limiting, SSE/thinking/tool translation security, AST import-boundary checks, and remote CLI gateway hardening ([templates/llm-gateway-architecture.md](templates/llm-gateway-architecture.md)).
+- **[Public APIs & MCP Servers Discovery](references/public-apis-discovery/README.md)** — Sanitized offline-queryable directory of community public REST APIs and MCP servers (`scripts/public_apis_catalog.py`), paired with transport/credential/MCP vetting rules.
+- **[Security Verification Discipline & Evidence Hygiene](references/security-verification-discipline/README.md)** — 7-Question triage gate, false-positive elimination rules (`Body-Diff`, `OOB-or-It-Didn't-Happen`, `Pre-Severity`), HAR/PII redaction, and stdlib redacted secret scanner ([scripts/secret_scan.py](scripts/secret_scan.py)).
+- **[Agent Harness Hardening, MCP Review & Context Loop](references/agent-harness-security/README.md)** — Agent runtime sandboxing, portable workspace containment, static MCP dependency pin auditing (`SAFE`/`MEDIUM`/`HIGH`/`REVIEW`), hidden-Unicode defense ([scripts/mcp_and_skill_audit.py](scripts/mcp_and_skill_audit.py)), and 6-phase verification loops.
+- **[Security Testing, Fuzzing & OWASP Pipeline Playbook](references/security-testing-playbook/README.md)** — SDLC-mapped security, secret-scanning/push-protection, fuzzing, mobile, QA, color, icon, notification, moderation, and E2EE tooling catalog ([scripts/engineering_tooling_catalog.py](scripts/engineering_tooling_catalog.py)) plus static JS/TS E2E test-smell detector ([scripts/e2e_smell_check.py](scripts/e2e_smell_check.py)).
+- **[Notifications, Text Moderation & E2EE Messaging](references/notifications-and-moderation/README.md)** — Push/VAPID/FCM security, lock-screen PII hygiene, layered media/text moderation (`ALLOW`/`REVIEW`/`BLOCK`), and modern E2EE protocol selection (`libsodium`, `MLS`, `matrix-rust-sdk` vs deprecated `libolm`).
+- **[Ads, Paid Media & Marketing Analytics MCP Security](references/ads-and-marketing-mcp/README.md)** — Read-first/paused-by-default ad-spend protection, OAuth 2.1 PKCE isolation, Conversions PII hygiene, and verified Ads/GA4 MCP & SDK catalog.

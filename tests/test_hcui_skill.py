@@ -28,6 +28,28 @@ class TestHcuiSkill(unittest.TestCase):
             flagged = validate_hcui.scan_gradients(root)
             self.assertEqual(flagged, [("app.css", 1)])
 
+    def test_scan_token_and_a11y_antipatterns(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "bad.tsx").write_text(
+                '<div className="bg-blue-500 space-y-4"><button tabIndex={2}>Go</button></div>',
+                encoding="utf-8",
+            )
+            (root / "good.tsx").write_text(
+                '<div className="bg-primary flex flex-col gap-4"><button type="button">Go</button></div>',
+                encoding="utf-8",
+            )
+            findings = validate_hcui.scan_token_and_a11y_antipatterns(root)
+            kinds = {(rel, kind) for rel, kind, _ in findings}
+            self.assertEqual(
+                kinds,
+                {
+                    ("bad.tsx", "raw_palette_color"),
+                    ("bad.tsx", "space_utility"),
+                    ("bad.tsx", "positive_tabindex"),
+                },
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

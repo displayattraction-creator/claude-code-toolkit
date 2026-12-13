@@ -13,6 +13,8 @@ description: >-
 ## Reference Modules (Load On-Demand)
 - [gradient-policy-and-semantic-colors.md](gradient-policy-and-semantic-colors.md) — Strict no-unnecessary-gradients rule, Orange/Green/Red/Blue/Grey semantic roles, status mappings, tokens, and WCAG 2.2 contrast.
 - [design-tokens-and-components.md](design-tokens-and-components.md) — Color, typography, `4px–48px` spacing, shapes, elevation, and reusable component rules.
+- [shadcn-component-and-token-patterns.md](shadcn-component-and-token-patterns.md) — OKLCH semantic tokens, Tailwind v4 `@theme inline`, Base UI vs. Radix vs. MUI composition, and offline UI ecosystem catalog (`scripts/ui_ecosystem_catalog.py`).
+- [color-science-and-icon-pipeline.md](color-science-and-icon-pipeline.md) — Contrast-first adaptive color palettes (`Leonardo`, `Color.js`, `Material Color Utilities`, `Open Props`, `Radix Colors`) and MIT/ISC SVG/PWA icon pipelines (`Lucide`, `Tabler`, `Phosphor`, `Iconify`).
 - [user-psychology-and-familiarity.md](user-psychology-and-familiarity.md) — Familiarity, recognition over recall, Hick-Hyman, Fitts's Law, error prevention, and category research without copying.
 - [platform-responsive-and-accessibility.md](platform-responsive-and-accessibility.md) — Web, Android (Material 3), iOS (HIG), Flutter, Desktop, Games, light/dark themes, and WCAG 2.2.
 - [design-rationale-and-review.md](design-rationale-and-review.md) — Mandatory 9-point developer design rationale, Design Review Engine, and automated gradient/token checks.

@@ -232,6 +232,19 @@ class TestRunScanners(unittest.TestCase):
             mock_builder.assert_called_once()
             mock_run.assert_not_called()
 
+    @patch("run_scanners.subprocess.run")
+    @patch("run_scanners.shutil.which", return_value="/usr/bin/osv-scanner")
+    def test_osv_scanner_inventory_and_command_builder(self, _mock_which, mock_run):
+        inv = run_scanners.get_inventory()
+        self.assertIn("osv_scanner", inv)
+        self.assertTrue(inv["osv_scanner"]["supported_for_execution"])
+        with tempfile.TemporaryDirectory() as tmp:
+            cmd, cwd, err = run_scanners.build_tool_command("osv_scanner", "/usr/bin/osv-scanner", tmp)
+            self.assertIsNone(err)
+            self.assertEqual(cwd, str(Path(tmp).resolve()))
+            self.assertEqual(cmd, ["/usr/bin/osv-scanner", "scan", "source", "-r", cwd])
+        mock_run.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

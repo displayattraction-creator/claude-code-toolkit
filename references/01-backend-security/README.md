@@ -8,3 +8,4 @@ Load this domain when the detected stack includes any server-side runtime or fra
 - [Insecure Deserialization](insecure-deserialization.md) — Load when deserializing untrusted payloads (`pickle`, `yaml`, `unserialize`, deep-merge).
 - [Race Conditions & TOCTOU](race-conditions.md) — Load when handling concurrent balance, inventory, or single-use state transitions.
 - [Error Handling & Logging](error-handling-logging.md) — Load when reviewing exception handlers, debug flags, and error responses.
+- [SSTI & XML External Entities (XXE)](ssti-and-xxe.md) — Load when rendering server-side templates (`Jinja2`, `Twig`, `Freemarker`) or parsing XML/SVG/Office documents.

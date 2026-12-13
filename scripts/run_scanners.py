@@ -45,6 +45,7 @@ TOOL_CATALOG: Dict[str, ToolSpec] = {
     "checkov": ToolSpec("checkov", ["checkov"], "static_local", False, True),
     "npm_audit": ToolSpec("npm_audit", ["npm"], "static_local", True, True),
     "pip_audit": ToolSpec("pip_audit", ["pip-audit"], "static_local", True, True),
+    "osv_scanner": ToolSpec("osv_scanner", ["osv-scanner"], "static_local", True, True),
     "firebase_emulator": ToolSpec("firebase_emulator", ["firebase"], "static_local", False, False),
     "owasp_zap": ToolSpec("owasp_zap", ["zap.sh", "zaproxy"], "network_dynamic", True, False),
     "nuclei": ToolSpec("nuclei", ["nuclei"], "network_dynamic", True, False),
@@ -141,7 +142,7 @@ def build_tool_command(
     emulator_test_cmd: Optional[str] = None,
 ) -> Tuple[Optional[List[str]], Optional[str], Optional[str]]:
     """Return (cmd_args, cwd, error_reason) for a supported tool."""
-    if tool_id in ("semgrep", "gitleaks", "trivy", "checkov", "npm_audit", "pip_audit", "firebase_emulator"):
+    if tool_id in ("semgrep", "gitleaks", "trivy", "checkov", "npm_audit", "pip_audit", "osv_scanner", "firebase_emulator"):
         path = Path(target).resolve()
         if not path.is_dir():
             return None, None, "Local target must be an existing directory."
@@ -158,6 +159,8 @@ def build_tool_command(
             return [exe, "audit", "--json"], cwd, None
         if tool_id == "pip_audit":
             return [exe, "--format", "json"], cwd, None
+        if tool_id == "osv_scanner":
+            return [exe, "scan", "source", "-r", cwd], cwd, None
         if tool_id == "firebase_emulator":
             if not emulator_config or not emulator_test_cmd:
                 return None, None, "Firebase Emulator requires explicit --emulator-config and --emulator-test-cmd."

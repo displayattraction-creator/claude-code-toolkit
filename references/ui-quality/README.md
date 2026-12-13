@@ -9,6 +9,11 @@ Load only the files relevant to the detected UI stack and task:
 - [Design System & Content](design-system-and-content.md) — Central tokens, typography, concise copy, localization/language consistency, and reusable components.
 - [Interactions & Notifications](interactions-and-notifications.md) — Shared toasts/notifications, async/loading/disabled states, duplicate-submit prevention, and error handling.
 - [Accessibility & UI Testing](accessibility-and-ui-testing.md) — Keyboard/focus/ARIA/contrast, responsive/visual tests, and interaction tests.
+- [React, Tailwind v4 & Dashboard A11y](react-tailwind-architecture-and-a11y.md) — Multi-layout routing, RTL logical CSS, i18n message parity, demo-vs-prod auth boundary, and strict JSX a11y rules.
+- [QA, E2E Test-Smell Defense & A11y Testing](qa-e2e-and-a11y-testing.md) — Test pyramid, `axe-core` automation bounds (~57% WCAG), JSDOM limits, and static E2E smell checks (`scripts/e2e_smell_check.py`).
+- [Autonomous Mobile & Web QA Agents](autonomous-mobile-and-web-qa.md) — Multimodal device targeting (`ARTEMIS`, `Mobilerun`, `Appium`, `Detox`), Logcat/screenshot diagnostics, and strict test-device/account isolation.
+- [Performance, Load Testing, Media Processing & Link Auditing](load-performance-visual-and-link-testing.md) — Core Web Vitals CI budgets (`Lighthouse CI`, `web-vitals`, `sitespeed.io`), signed `imgproxy`/`sharp`/`libheif` SSRF & decompression-bomb defense, authorized load testing (`k6`, `Locust`, `Gatling`, `Fortio`, `Vegeta`), crawler/browser-agent isolation (`Scrapy`, `Crawl4AI`, `Browser-Use`), and `lychee`/`OpenTelemetry` scrubbing.
+- [Flutter & Android Hang, ANR, Freeze & Memory Remediation](flutter-hang-anr-and-memory-remediation.md) — Extracted DevTools profile/release frame budgets (`<=16.6ms`/`<=8.3ms`), `ApplicationExitInfo`/`ProfilingManager`/`MetricKit` post-mortem recovery, `Choreographer`/RunLoop stall tracing, ring-buffered `SchedulerBinding` monitoring gated by `kDebugMode`, `Isolate.run` offload, `didHaveMemoryPressure` cache trims, cursor pagination, and physical device verification.
 - [Repeatable Quality Gate](quality-gate.md) — Stack/route/tool inventory, honest reporting (`NOT TESTED` / `UNAVAILABLE`), and root-cause fixing.
 
 See also: [UI Quality Checklist](../../checklists/ui-quality.md).

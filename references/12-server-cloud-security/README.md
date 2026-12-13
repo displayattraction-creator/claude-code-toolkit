@@ -4,6 +4,7 @@ Load this domain when the detected stack includes web servers, reverse proxies, 
 
 ## Implemented Categories
 - [CDN & Media Delivery Security](cdn-and-media-delivery.md) — Load when reviewing cache headers, private-content caching, cache invalidation after deletion, origin protection, signed URLs/cookies, or media delivery.
+- [External Attack-Surface, DNS & Perimeter Hygiene](external-surface-and-dns-hygiene.md) — Load when auditing DNS/subdomain takeover prevention, SPF/DKIM/DMARC anti-spoofing, public storage exposure, and host/egress hardening.
 
 ## Planned Categories (Not Yet Implemented)
 - `nginx-and-apache-hardening.md` *(Planned)*

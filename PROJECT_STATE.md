@@ -2,8 +2,8 @@
 
 ## 1. Current Phase & Status
 
-- **Current Phase:** Phase 8 Complete — Released `v1.0.0` at https://github.com/rajputravisingh08/ai-security-engineer (`Public`). Local full test suite (`2026-12-02`, `python -m unittest discover -s tests -v`, exit `0`): `103` `unittest` cases passing (`0` failures, `0` skips); `python scripts/check_markdown_links.py` (`135 files, 0 broken links`, exit `0`); `python scripts/structure_validator.py .` (`178` files, `PASS`, `0` findings). Hosted GitHub Actions **Validate** CI (`runs/46751076621`) passed on both `ubuntu-24.04` (Python `3.9`) and `ubuntu-latest` (Python `3.12`).
-- **Git Status:** Initialized on `main`; remote `origin` at `https://github.com/rajputravisingh08/ai-security-engineer.git` (`Public`).
+- **Current Phase:** Active Public Release under Display Attraction (`@displayattraction-creator`) at https://github.com/displayattraction-creator/claude-code-toolkit (`Public`). Local full test suite (`python -m unittest discover -s tests -v`, exit `0`): `134` `unittest` cases passing (`0` failures, `0` skips); `python scripts/check_markdown_links.py` (`220 files, 0 broken links`, exit `0`); `python scripts/structure_validator.py .` (`294` files, `PASS`, `0` findings).
+- **Git Status:** Maintained on `main` targeting `https://github.com/displayattraction-creator/claude-code-toolkit.git` (`Public`).
 
 ## 2. Completed Work
 

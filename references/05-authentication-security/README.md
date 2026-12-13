@@ -7,3 +7,4 @@ Load this domain when the detected stack implements user login, password managem
 - [OAuth 2.0 & OpenID Connect (OIDC)](oauth-oidc.md) — Load when integrating social login, SSO, or OAuth/OIDC authorization flows.
 - [MFA & Account Recovery](mfa-and-recovery.md) — Load when implementing TOTP/WebAuthn MFA, OTPs, or password-reset recovery.
 - [Brute-Force & Credential-Stuffing Protection](brute-force-protection.md) — Load when reviewing login/OTP throttling, lockouts, and enumeration.
+- [SAML & Federated Enterprise SSO Security](saml-and-sso-security.md) — Load when auditing SAML ACS endpoints, XML signature verification, `NameID` parsing, or IdP trust pinning.
