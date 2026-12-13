@@ -49,7 +49,17 @@ def inventory_ui_quality(root: Path) -> Dict[str, object]:
         {
             "check": "responsive_layout_and_overflow",
             "status": "NOT TESTED" if pw_ready else "UNAVAILABLE",
-            "reason": "Inventory only; runtime viewport checks require executing project tests.",
+            "reason": "Inventory only; runtime 320px-1920px button/card/text overflow and screenshot comparison require live rendering checks (AI_MANDATORY_UI_LAYOUT_AND_OVERFLOW_AUDIT.md).",
+        },
+        {
+            "check": "familiar_ux_and_zero_learning_curve",
+            "status": "NOT TESTED",
+            "reason": "Inventory only; verify first-time-user discoverability, predictable icons, and platform conventions (AI_FAMILIAR_UI_UX_AND_ZERO_LEARNING_CURVE_POLICY.md).",
+        },
+        {
+            "check": "no_emoji_ui_policy",
+            "status": "NOT TESTED",
+            "reason": "Run scripts/validate_hcui.py --scan-no-emoji <ui_dir> to enforce zero emojis across new and legacy UI views (AI_NO_EMOJI_IN_UI_POLICY.md).",
         },
         {
             "check": "accessibility_keyboard_and_labels",

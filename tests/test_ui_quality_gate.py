@@ -36,6 +36,10 @@ class TestUiQualityGate(unittest.TestCase):
             self.assertIn("Next.js", res["ui_frameworks"])
             self.assertIn("Tailwind CSS", res["detected_configs"])
             self.assertIn("app", res["route_directories"])
+            check_names = {c["check"] for c in res["recommended_checks"]}
+            self.assertIn("responsive_layout_and_overflow", check_names)
+            self.assertIn("familiar_ux_and_zero_learning_curve", check_names)
+            self.assertIn("no_emoji_ui_policy", check_names)
             self.assertTrue(all(c["status"] in ("NOT TESTED", "UNAVAILABLE") for c in res["recommended_checks"]))
 
     def test_symlink_outside_root_skipped(self):

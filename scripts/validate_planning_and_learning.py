@@ -21,10 +21,18 @@ REQUIRED_DOCS = (
     "AI_AUTONOMOUS_PC_HANG_RECOVERY_POLICY.md",
     "AI_FULL_PROJECT_DEPENDENCY_AND_IMPACT_ANALYSIS_POLICY.md",
     "AI_NO_EMOJI_IN_UI_POLICY.md",
+    "AI_MANDATORY_UI_LAYOUT_AND_OVERFLOW_AUDIT.md",
+    "AI_FAMILIAR_UI_UX_AND_ZERO_LEARNING_CURVE_POLICY.md",
+    "AI_MANDATORY_PROJECT_DECOMPOSITION_AND_COMPLETE_EXECUTION.md",
     "Documentation/PC_PERFORMANCE_RECOVERY_LOG.md",
     "Documentation/PROJECT_DATA_FLOW_AND_DEPENDENCIES.md",
+    "Documentation/PROJECT_MASTER_PROGRESS.md",
+    "Documentation/FINAL_PROJECT_COMPLETION_REPORT.md",
     "PROJECT_DEPENDENCY_GRAPH.md",
     "templates/dependency-impact-plan.md",
+    "templates/ui-layout-audit-plan.md",
+    "templates/familiar-ux-research-plan.md",
+    "templates/project-decomposition-tracker.md",
     "templates/admin-panel-implementation-plan.md",
     "templates/project-growth-agent-pack.md",
     "templates/ui-ux-research-plan.md",
@@ -107,6 +115,18 @@ def validate_repo(repo_root: Path) -> list[str]:
                 "## 1. Original Problem",
                 "## 3. Forward & Reverse Data Flow Diagram",
                 "## 6. End-to-End Connected Test Matrix",
+            )
+        elif plan.name.startswith("UI_LAYOUT_AUDIT_") and TASK_NAME_RE.match(plan.name.removeprefix("UI_LAYOUT_AUDIT_")):
+            special_headings = (
+                "## 1. Pages & Components Inspected",
+                "## 2. Screen Sizes & Environments Tested",
+                "## 4. Defects Discovered, Fixes Applied & Regression Results",
+            )
+        elif plan.name.startswith("FAMILIAR_UX_RESEARCH_") and TASK_NAME_RE.match(plan.name.removeprefix("FAMILIAR_UX_RESEARCH_")):
+            special_headings = (
+                "## 1. Application Context & Target User Expectations",
+                "## 3. Familiar Navigation, Icons & Component Strategy",
+                "## 4. Realistic First-Time User Scenarios & Usability Validation",
             )
         if special_headings is not None:
             content = plan.read_text(encoding="utf-8", errors="replace")

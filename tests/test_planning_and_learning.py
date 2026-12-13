@@ -83,6 +83,32 @@ class TestPlanningAndLearning(unittest.TestCase):
             dep_errors = validate_planning_and_learning.validate_repo(root)
             self.assertTrue(any("Forward & Reverse Data Flow" in e for e in dep_errors))
 
+            dep_plan.unlink()
+            layout_plan = root / "plans" / "UI_LAYOUT_AUDIT_TASK-20261214-001.md"
+            layout_plan.write_text(
+                "## 1. Pages & Components Inspected\n"
+                "## 2. Screen Sizes & Environments Tested\n"
+                "## 4. Defects Discovered, Fixes Applied & Regression Results\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_planning_and_learning.validate_repo(root), [])
+            layout_plan.write_text("## 1. Pages & Components Inspected\n", encoding="utf-8")
+            layout_errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Screen Sizes & Environments Tested" in e for e in layout_errors))
+
+            layout_plan.unlink()
+            ux_plan = root / "plans" / "FAMILIAR_UX_RESEARCH_TASK-20261214-001.md"
+            ux_plan.write_text(
+                "## 1. Application Context & Target User Expectations\n"
+                "## 3. Familiar Navigation, Icons & Component Strategy\n"
+                "## 4. Realistic First-Time User Scenarios & Usability Validation\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(validate_planning_and_learning.validate_repo(root), [])
+            ux_plan.write_text("## 1. Application Context & Target User Expectations\n", encoding="utf-8")
+            ux_errors = validate_planning_and_learning.validate_repo(root)
+            self.assertTrue(any("Realistic First-Time User Scenarios" in e for e in ux_errors))
+
 
 if __name__ == "__main__":
     unittest.main()

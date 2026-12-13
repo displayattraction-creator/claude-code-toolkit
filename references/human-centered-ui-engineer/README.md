@@ -24,4 +24,6 @@ description: >-
 - **UI Quality (`../ui-quality/README.md`):** Provides responsive-first checklists and `scripts/ui_quality_gate.py`.
 - **UIRE (`../ui-reliability-engineer/README.md`):** Enforces interaction state machines, loading isolation, and backend idempotency.
 - **AI Security Engineer (`../../SKILL.md`):** Protects security, authorization, and sensitive operations.
+- [AI Familiar UI/UX & Zero Learning Curve Policy (`../../AI_FAMILIAR_UI_UX_AND_ZERO_LEARNING_CURVE_POLICY.md`)](../../AI_FAMILIAR_UI_UX_AND_ZERO_LEARNING_CURVE_POLICY.md) — Enforce intuitive zero-tutorial UX patterns (`plans/FAMILIAR_UX_RESEARCH_<TASK_ID>.md`) alongside Pinterest visual research.
+- [AI Mandatory UI Layout & Overflow Audit (`../../AI_MANDATORY_UI_LAYOUT_AND_OVERFLOW_AUDIT.md`)](../../AI_MANDATORY_UI_LAYOUT_AND_OVERFLOW_AUDIT.md) — Live browser/device overflow checks (`320px–1920px`), button/card/text bounds, and before/after screenshot comparisons (`plans/UI_LAYOUT_AUDIT_<TASK_ID>.md`).
 - **Template:** [design-system-template.md](../../templates/design-system-template.md) | **Validator:** `python scripts/validate_hcui.py`
